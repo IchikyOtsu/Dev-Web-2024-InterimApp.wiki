@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Delcroix Brice] | [IchikyOtsu] | [Lien US] | [Lien US] 
+[Charlier Aloïs] | [pseudo] | [Lien US] | [Lien US] 
+[Detilleux Bruno] | [pseudo] | [Lien US] | [Lien US] 
+[Lefèvre Pierre-Louis] | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
