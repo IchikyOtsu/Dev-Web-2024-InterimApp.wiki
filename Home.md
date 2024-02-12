@@ -9,10 +9,10 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 [Detilleux Bruno] | [[Makker5000](https://github.com/Makker5000)] | [Lien US] | [Lien US] 
 [Lefèvre Pierre-Louis] | [pseudo] | [Lien US] | [Lien US] 
 
-
 ## Description du projet
 
 Une application web conçue pour une agence d'intérim vise à améliorer la manière dont les contrats sont communiqués entre les entreprises et les clients. En offrant une plateforme intuitive et sécurisée, elle permet une gestion efficace et transparente des contrats d'intérim, facilitant ainsi le processus de recrutement et assurant une meilleure coordination entre toutes les parties impliquées. 
+![Capture d'écran 2024-02-12 202607](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/37b8ce57-ff33-4d64-aaea-5fcdc43d35b4)
 
 ## Technologies choisies
 
