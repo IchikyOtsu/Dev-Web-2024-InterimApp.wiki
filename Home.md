@@ -12,7 +12,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Une application web conçue pour une agence d'intérim vise à améliorer la manière dont les contrats sont communiqués entre les entreprises et les clients. En offrant une plateforme intuitive et sécurisée, elle permet une gestion efficace et transparente des contrats d'intérim, facilitant ainsi le processus de recrutement et assurant une meilleure coordination entre toutes les parties impliquées. 
 
 ## Technologies choisies
 
