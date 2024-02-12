@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [04] - Projet [Proxideal]
 
 ## Membres du groupe
 
