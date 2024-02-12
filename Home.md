@@ -6,7 +6,8 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
 [Delcroix Brice] | [IchikyOtsu] | [Lien US] | [Lien US] 
 [Charlier Aloïs] | [[Alocrl](https://github.com/Alocrl)] | [Lien US] | [Lien US] 
-[Detilleux Bruno] | [Makker5000] | [Lien US] | [Lien US] 
+[Detilleux Bruno] | [
+Makker5000] | [Lien US] | [Lien US] 
 [Lefèvre Pierre-Louis] | [pseudo] | [Lien US] | [Lien US] 
 
 
