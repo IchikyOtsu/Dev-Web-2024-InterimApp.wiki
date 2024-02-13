@@ -10,13 +10,13 @@
 
 ## 1.1 Justification du choix 
 
-_([Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  _
+([Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.
 
-_Exemples de ce qu'il ne faut pas faire : _
-_"Nous avons choisi Django" _
-_- "parce que nous avons fait du Python en Q1 "_
-_- "parce que nous avions envie d'apprendre cette technologique "_
-_- "parce que c'est une technologie très utilisée sur Internet ])_
+Exemples de ce qu'il ne faut pas faire :
+"Nous avons choisi Django"
+- "parce que nous avons fait du Python en Q1 "
+- "parce que nous avions envie d'apprendre cette technologique "
+- "parce que c'est une technologie très utilisée sur Internet ])
 
 Ce framework est une surcouche de NodeJS ajoutant pas mal de nouvelles fonctionnalités ainsi que de performances à celui-ci. Il vient régler
 		certains problème de redondance de NodeJS, il est plus rapide et surtout est un framework beaucoup plus minimaliste incitant à la 
