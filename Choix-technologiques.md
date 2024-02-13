@@ -6,36 +6,35 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+**ExpressJS**
 
 ## 1.1 Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+_([Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  _
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+_Exemples de ce qu'il ne faut pas faire : _
+_"Nous avons choisi Django" _
+_- "parce que nous avons fait du Python en Q1 "_
+_- "parce que nous avions envie d'apprendre cette technologique "_
+_- "parce que c'est une technologie très utilisée sur Internet ])_
 
-# 2. Backend : base de données
-
-1. **PostgreSQL**
-2. **ExpressJS**
-
-## 2.1 Justification du choix 
-1. PostgreSQL est un système de gestion de base de données relationnelle objet contrairement à MySQL qui fonctionne avec un système
-		purement relationnelle, il est alors intéressant car il permettrait plus de possibilités et maniabilité. Ce framework prend en charge 
-                tous les mêmes types de données que MySQL en plus des adresses réseaux géométriques, énumérées, les tableaux, les plages,... Là où 
-                MySQL ne répond plus au norme ACID PostgreSQL lui y répond pleinement. Malgré sa courbe d'apprentissage plus pentue que MySQL celui-ci
-		est plus performant et plus durable dans le temps pour des maintenances du projets.
-
-2. Ce framework est une surcouche de NodeJS ajoutant pas mal de nouvelles fonctionnalités ainsi que de performances à celui-ci. Il vient régler
+Ce framework est une surcouche de NodeJS ajoutant pas mal de nouvelles fonctionnalités ainsi que de performances à celui-ci. Il vient régler
 		certains problème de redondance de NodeJS, il est plus rapide et surtout est un framework beaucoup plus minimaliste incitant à la 
                 productivité. Il permet des conceptions de projets d'envergures tout en maintenant une facilité de compréhension, et il a de plus une 
                 grande communauté facilitant son apprentissage. Ce framework permettrait entre autre à faciliter les requêtes à la base de données. Il 
                 permettrait également de faire des routes modulaires. Il est également un très bon choix pour le long terme car celui-ci s'inscrit 
                 comme PostgreSQL dans une optique de durabilité pour des sites et application web du "futur".
+
+# 2. Backend : base de données
+
+**PostgreSQL**
+
+## 2.1 Justification du choix 
+PostgreSQL est un système de gestion de base de données relationnelle objet contrairement à MySQL qui fonctionne avec un système
+		purement relationnelle, il est alors intéressant car il permettrait plus de possibilités et maniabilité. Ce framework prend en charge 
+                tous les mêmes types de données que MySQL en plus des adresses réseaux géométriques, énumérées, les tableaux, les plages,... Là où 
+                MySQL ne répond plus au norme ACID PostgreSQL lui y répond pleinement. Malgré sa courbe d'apprentissage plus pentue que MySQL celui-ci
+		est plus performant et plus durable dans le temps pour des maintenances du projets.
 
 # 3. Frontend
 
