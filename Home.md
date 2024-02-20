@@ -45,7 +45,7 @@ ViteJS permet un démarrage rapide du serveur grâce à des modules natifs dans 
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de temps](https://app.clockify.me/projects/65cb86121f40b271250f8acf/edit)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
