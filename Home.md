@@ -20,21 +20,18 @@ Une application web conçue pour une agence d'intérim vise à améliorer la man
 ### Backend
 
 #### ExpressJS
-##### Justification du choix
 
 ExpressJS a été choisi comme framework backend en raison de ses performances améliorées par rapport à NodeJS. Il résout les problèmes de redondance et offre une approche minimaliste favorisant la productivité. Avec une grande communauté et une facilité d'apprentissage, il permet des projets d'envergure tout en maintenant la compréhensibilité du code. Sa modularité facilite les requêtes à la base de données et la gestion des routes. En outre, il s'aligne sur une vision de durabilité pour les projets web à long terme.
 
 ### Base de données
 
 #### PostgreSQL
-##### Justification du choix
 
 PostgreSQL a été préféré à MySQL en raison de sa nature relationnelle objet, offrant plus de flexibilité et de fonctionnalités telles que la prise en charge des types de données avancés et le respect total des normes ACID. Bien que son apprentissage puisse être plus exigeant, sa performance et sa durabilité à long terme en font un choix optimal pour la maintenance des projets.
 
 ### Frontend
 
 #### SolidJS & ViteJS
-##### Justification du choix
 
 SolidJS a été choisi pour le frontend en raison de son approche basée sur les primitives, évitant ainsi le rafraîchissement complet du DOM et l'utilisation de DOM virtuel, ce qui améliore l'efficacité.
 
