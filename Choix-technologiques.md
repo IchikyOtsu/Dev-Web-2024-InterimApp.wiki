@@ -10,20 +10,18 @@
 
 ## 1.1 Justification du choix 
 
-([Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.
-
-Exemples de ce qu'il ne faut pas faire :
-"Nous avons choisi Django"
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ])
-
 Ce framework est une surcouche de NodeJS ajoutant pas mal de nouvelles fonctionnalités ainsi que de performances à celui-ci. Il vient régler
 		certains problème de redondance de NodeJS, il est plus rapide et surtout est un framework beaucoup plus minimaliste incitant à la 
                 productivité. Il permet des conceptions de projets d'envergures tout en maintenant une facilité de compréhension, et il a de plus une 
                 grande communauté facilitant son apprentissage. Ce framework permettrait entre autre à faciliter les requêtes à la base de données. Il 
                 permettrait également de faire des routes modulaires. Il est également un très bon choix pour le long terme car celui-ci s'inscrit 
-                comme PostgreSQL dans une optique de durabilité pour des sites et application web du "futur".
+                comme PostgreSQL dans une optique de durabilité pour des sites et application web du "futur". Si on le compare à PHP et Apache, 
+                ExpressJS permettrait de ne pas changer de langage de programmation pour la partie Backend et éviter le réapprentissage d'un autre 
+                langage et une autre technologie complètement différentes. Malgré le fait que PHP avec Apache est considéré comme plus simple à 
+                l'apprentissage il permet une moins grande flexibilité au niveau des modules exécutés. De plus un serveur Apache peut necessiter plus 
+                de configuration afin d'être performant, tandis ce que ExpressJS se reposant sur NodeJS avec son fonctionnement en asynchrone permet 
+                une performance accrue dans de nombreux cas. ExpressJS va permettre beaucoup de flexibilité là où PHP et Apache son privilégié pour la 
+                simplicité et la stabilité.
 
 # 2. Backend : base de données
 
