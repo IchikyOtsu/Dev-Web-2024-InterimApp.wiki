@@ -42,17 +42,27 @@ PostgreSQL est un système de gestion de base de données relationnelle objet co
 2. **ViteJS**
 
 ## 3.1 Justification du choix 
-1. La où React utilise un DOM Virtuel et un algorythme de comparaison pour mettre à jour le DOM, Solid JS utilise utilise des primitives afin
+### Solid JS
+La où React utilise un DOM Virtuel et un algorythme de comparaison pour mettre à jour le DOM, Solid JS utilise utilise des primitives afin
 		de gérer les états des différents objets et utilise son compilateur pour mettre à jour. Ce qui a pour effet de ne pas devoir 
                 raffraichir tout le DOM ainsi que cela ne nécessite pas de DOM Virtuel.
 
-2. ViteJS permet de démarrer rapidement un serveur grâce à des modules natifs dans le navigateur. Le rechargement de la page est également très
-		rapide car il utilise un rechargement à chaud, il change les éléments directement dans le DOM sans nécessité de rechargement. De
-		plus cette outil est très versatile et configurable à souhait sans avoir une courbe d'apprentissage trop longue. Il utilise également
-		Rollup pour les builds en production, il optimise le code et réduit la taille du bundle pour permettre une rapidité et une
-		maintenance plus durable. Il supporte également Typescript ainsi que JSX et le CSS, ainsi que Sass ce qui en fait un bon choix pour
-		éviter d'avoir trop de dépendances de cette technologie. Il possède également une grande croissance et énormément de plugins pour
-		étendre ses fonctionnalités.
+
+
+### Avantages principaux de Vite JS
+
+1. **Performance améliorée** : Vite JS améliore considérablement le temps de démarrage du serveur de développement en pré-bundling les dépendances avec esbuild, qui est jusqu'à 100 fois plus rapide que les bundlers basés sur JavaScript. Cela réduit le temps d'attente pour le démarrage à froid du serveur de développement et accélère les mises à jour grâce à l'utilisation de modules ES natifs dans le navigateur.
+
+2. **Hot Module Replacement (HMR)** : Vite offre des fonctionnalités HMR avancées, permettant aux développeurs de voir immédiatement les changements effectués dans leur application sans recharger la page entière. Cela maintient l'état de l'application et accélère le cycle de développement.
+
+3. **Prise en charge étendue des langages et des cadres** : Vite prend en charge une variété de langages et de frameworks dès le départ, y compris Vue, React, Preact et Vanilla JS ainsi que **SolidJS**. Il est également facile de configurer et d'étendre grâce à `vite.config.js` ou `vite.config.ts`.
+
+4. **Facilité de démarrage** : Créer un nouveau projet avec Vite est simple grâce à sa CLI, qui permet de scaffold un projet avec des templates pris en charge tels que Vue, React, et bien d'autres.
+
+5. **Optimisation pour la production** : Bien que Vite tire parti des modules ES natifs pour le développement, il utilise Rollup pour les builds de production, assurant ainsi des bundles optimisés, le tree shaking, et le lazy loading pour de meilleures performances en production.
+
+6. **Configuration flexible** : Vite permet une grande flexibilité dans la configuration de notre projet, en offrant la possibilité d'étendre la configuration par défaut pour répondre aux besoins spécifiques de notre application.
+
 
 # 4. Autres choix
 Aucun
