@@ -10,18 +10,46 @@
 
 ## 1.1 Justification du choix 
 
-Ce framework est une surcouche de NodeJS ajoutant pas mal de nouvelles fonctionnalités ainsi que de performances à celui-ci. Il vient régler
-		certains problème de redondance de NodeJS, il est plus rapide et surtout est un framework beaucoup plus minimaliste incitant à la 
-                productivité. Il permet des conceptions de projets d'envergures tout en maintenant une facilité de compréhension, et il a de plus une 
-                grande communauté facilitant son apprentissage. Ce framework permettrait entre autre à faciliter les requêtes à la base de données. Il 
-                permettrait également de faire des routes modulaires. Il est également un très bon choix pour le long terme car celui-ci s'inscrit 
-                comme PostgreSQL dans une optique de durabilité pour des sites et application web du "futur". Si on le compare à PHP et Apache, 
-                ExpressJS permettrait de ne pas changer de langage de programmation pour la partie Backend et éviter le réapprentissage d'un autre 
-                langage et une autre technologie complètement différentes. Malgré le fait que PHP avec Apache est considéré comme plus simple à 
-                l'apprentissage il permet une moins grande flexibilité au niveau des modules exécutés. De plus un serveur Apache peut necessiter plus 
-                de configuration afin d'être performant, tandis ce que ExpressJS se reposant sur NodeJS avec son fonctionnement en asynchrone permet 
-                une performance accrue dans de nombreux cas. ExpressJS va permettre beaucoup de flexibilité là où PHP et Apache son privilégié pour la 
-                simplicité et la stabilité.
+**Introduction:**
+Ce framework, en tant que surcouche de NodeJS, apporte de nouvelles fonctionnalités et améliore considérablement les performances de NodeJS. Il vise à résoudre les problèmes de redondance tout en favorisant la vitesse et la minimalisme, encourageant ainsi la productivité.
+
+**Avantages principaux:**
+1. **Optimisation de la redondance:**
+   - Résout les problèmes de redondance inhérents à NodeJS.
+  
+2. **Performance accrue:**
+   - Surpasse NodeJS en termes de vitesse d'exécution.
+
+3. **Minimalisme propice à la productivité:**
+   - Se distingue par sa simplicité, favorisant une productivité élevée.
+
+4. **Conception de projets étendus:**
+   - Facilite la réalisation de projets d'envergure tout en maintenant une compréhension aisée.
+
+5. **Communauté active:**
+   - Bénéficie d'une grande communauté, facilitant l'apprentissage et le partage de connaissances.
+
+**Fonctionnalités clés:**
+1. **Facilitation des requêtes à la base de données:**
+   - Simplifie les requêtes à la base de données pour une meilleure efficacité.
+
+2. **Routes modulaires:**
+   - Permet la création de routes modulaires, améliorant la structure du code.
+
+3. **Durabilité à long terme:**
+   - S'aligne sur une perspective de durabilité, similaire à PostgreSQL, pour les sites et applications web du futur.
+
+4. **Comparaison avec PHP et Apache:**
+   - Évite le changement de langage Backend, offrant une continuité et réduisant la courbe d'apprentissage.
+
+5. **Flexibilité supérieure à PHP et Apache:**
+   - Offre une flexibilité accrue par rapport à PHP et Apache.
+
+6. **Performance asynchrone:**
+   - Capitalise sur le fonctionnement asynchrone de NodeJS pour des performances améliorées dans divers scénarios.
+
+**Conclusion:**
+En résumé, ExpressJS se positionne comme un choix judicieux pour des projets exigeants, offrant une solution performante, flexible et durable, tout en éliminant les barrières liées à l'apprentissage de nouveaux langages et technologies.
 
 # 2. Backend : base de données
 
