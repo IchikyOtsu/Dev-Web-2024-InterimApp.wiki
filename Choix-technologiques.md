@@ -56,11 +56,11 @@ En résumé, ExpressJS se positionne comme un choix judicieux pour des projets e
 **PostgreSQL**
 
 ## 2.1 Justification du choix 
-PostgreSQL est un système de gestion de base de données relationnelle objet contrairement à MySQL qui fonctionne avec un système
-		purement relationnelle, il est alors intéressant car il permettrait plus de possibilités et maniabilité. Ce framework prend en charge 
-                tous les mêmes types de données que MySQL en plus des adresses réseaux géométriques, énumérées, les tableaux, les plages,... Là où 
-                MySQL ne répond plus au norme ACID PostgreSQL lui y répond pleinement. Malgré sa courbe d'apprentissage plus pentue que MySQL celui-ci
-		est plus performant et plus durable dans le temps pour des maintenances du projets.
+PostgreSQL, en tant que système de gestion de bases de données relationnelles, est bien adapté aux applications professionnelles où la relation entre les techniciens et les entreprises est essentielle. Il est conforme au standard SQL et assure une gestion efficace des relations complexes entre différentes entités, permettant ainsi une modélisation précise des interactions.
+
+De plus, PostgreSQL fournit un large éventail de contraintes d'intégrité, telles que des clés étrangères, des contraintes de validation et des règles de domaine, pour garantir la cohérence et la validité des données. Cela garantit que seules les données répondant aux règles définies peuvent être insérées ou mises à jour dans la base de données, ce qui est essentiel au maintien de l'intégrité des informations sensibles telles que les qualifications personnelles et les besoins de l'entreprise.
+
+Enfin, PostgreSQL prend en charge les transactions ACID (Atomicité, Consistence, Isolation, Durabilité) pour garantir que les opérations de base de données peuvent être effectuées de manière fiable même en cas de panne ou d'erreur du système, ce qui est essentiel pour garantir la fiabilité et la cohérence des données dans des environnements dynamiques tels que celui de l'interim.
 
 # 3. Frontend
 
