@@ -37,12 +37,12 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 - **Entreprises :** Elles obtiennent une réponse rapide à leurs offres d'emploi, avec une visibilité claire sur les étudiants qui ont accepté les offres. Cela permet une planification plus efficace et une mise en œuvre rapide des projets ou des tâches temporaires.
 
-# Epic 4 : Communication
+## Epic 4 : Communication
 
-## Objectif Principal
+**Objectif Principal :**
 Faciliter la communication entre les étudiants, les employeurs et les intermédiaires tout au long du processus de recrutement et d'intégration, en fournissant des notifications en temps réel et des outils de messagerie intégrés.
 
-## Fonctionnalités Clés
+**Fonctionnalités Clés :**
 1. **Notifications de Nouveaux Shifts :** Les utilisateurs reçoivent des notifications dès qu'un nouveau shift correspondant à leur profil est disponible, ce qui leur permet de postuler rapidement et efficacement.
 2. **Notifications de Validation de Shifts :** Les utilisateurs sont informés dès qu'un shift pour lequel ils ont postulé est validé par l'employeur, assurant ainsi une mise à jour instantanée de leur emploi du temps.
 3. **Notifications de Nouveaux Messages :** Les utilisateurs reçoivent des notifications dès qu'ils reçoivent un nouveau message dans la fonctionnalité de chat de l'application, ce qui leur permet de répondre rapidement aux demandes ou aux questions des employeurs ou des collègues.
@@ -51,7 +51,7 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 6. **Ouverture Automatique de Conversations Chat :** Une fois qu'un shift est validé par l'employeur, une conversation chat est automatiquement ouverte avec les employés concernés et l'intermédiaire ou le business, facilitant ainsi la communication et la coordination avant le début du shift.
 7. **Notifications de Rappel pour les Shifts :** Les utilisateurs reçoivent une notification de rappel avant le début d'un shift pour lequel ils ont été sélectionnés, évitant ainsi les oublis et assurant une meilleure gestion de leurs engagements professionnels.
 
-## Valeur pour les Clients
+**Valeur pour les Clients :**
 - **Étudiants :** Ils bénéficient d'une communication fluide et instantanée tout au long du processus de recrutement et d'intégration, ce qui leur permet de rester informés et réactifs aux changements dans leur emploi du temps et aux demandes des employeurs.
 - **Employeurs :** Ils peuvent facilement communiquer avec les étudiants et les intermédiaires, garantissant ainsi une coordination efficace avant et pendant les shifts, ce qui se traduit par une meilleure planification et une exécution plus fluide des projets.
 
