@@ -59,6 +59,21 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 4. **Visibilité et transparence :** Les utilisateurs ont accès à des informations détaillées sur les entreprises et les statistiques du marché, ce qui leur permet de prendre des décisions éclairées en matière d'emploi ou de recrutement.
 
+## Epic 2 : Gestion des Offres d’Intérim (Advert Publisher)
+
+**Objectif Principal :** Améliorer la gestion des annonces d'offre d'emploi et faciliter l'interaction entre les entreprises, les administrateurs et les candidats. Cet Epic vise à rendre le processus de recherche, d'application et de suivi des offres d'emploi plus efficace et convivial.
+
+**Fonctionnalités Clés :**
+-	**Création, Modification et Suppression d'Annonces :** Permet aux entreprises et aux administrateurs de créer, modifier et supprimer des annonces d'offre d'emploi. Chaque annonce est présentée sous forme de carte dans un fil d'actualité, affichant des détails tels que le gain potentiel, les dates et heures de prestations, le lieu et le nom de l'entreprise.
+-	**Filtrage des Annonces :** Offre aux candidats et aux administrateurs la possibilité d'appliquer des filtres sur le fil d'actualité, facilitant ainsi la recherche d'offres adaptées. Les offres sont triées en fonction des critères sélectionnés, et un message s'affiche en cas d'absence d'offres correspondantes.
+-	**Affichage Complet des Annonces :** Permet aux utilisateurs de cliquer sur une annonce pour obtenir une vue complète de toutes les informations supplémentaires cachées. L'annonce s'affiche en grand écran, offrant une expérience détaillée de l'offre.
+-	**Ajout d'Offres aux Favoris :** Donne aux candidats la possibilité d'ajouter des offres d'emploi à leurs favoris, simplifiant ainsi leur processus de recherche. Les favoris sont accessibles en moins de deux clics, soit via un menu distinct, soit en appliquant un filtre dédié.
+
+**Valeur pour les Clients :**
+-	**Candidats :** Ils bénéficient d'une interface conviviale pour rechercher, filtrer et obtenir des détails complets sur les offres d'emploi. L'ajout d'offres aux favoris facilite la gestion de leurs opportunités préférées.
+-	**Entreprises et Administrateurs :** Ils disposent d'un moyen flexible de créer, modifier et supprimer des annonces, ainsi que d'une visibilité claire sur les candidats qui ont appliqué des filtres et ajouté des offres aux favoris. Cette fonctionnalité améliore la planification et l'exécution rapide des projets ou des tâches temporaires.
+
+
 ## Epic 3 : Candidature et Sélection 
 
 **Objectif Principal :** Optimiser le processus par lequel les étudiants répondent aux offres d'emploi, de l'acceptation de l'offre à l'intégration de l'engagement dans leur planning. Cet Epic vise à simplifier et accélérer le recrutement en permettant une interaction directe et efficace entre les étudiants et les entreprises.
@@ -160,6 +175,42 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
    - **Critères d’acceptation :**
      - L’administrateur peut accepter ou refuser une entreprise
      - L’administrateur a accès à des informations spéciales pour authentifier l’entreprise
+
+## User Stories de l'Epic 2 : Gestion des Offres d'Intérim (Advert Publisher)
+
+### US 2.1 - Gestion des Annonces d'Offre d'Emploi
+-**Titre :** En tant qu'Entreprise et Administrateur, je souhaite pouvoir créer, modifier et supprimer des annonces d'offre d'emploi.
+-**Code Unique :** US 2.1
+-**Valeur pour le client :** Permet la gestion flexible des annonces d'emploi.
+-**Description :** Des cartes/publications pour chaque offre d'emploi sont répertoriées dans un fil d'actualité, affichant des informations telles que le gain possible, les dates et heures de prestations, le lieu, et le nom de l'entreprise. Chaque carte peut être modifiée par l'entreprise émettrice et l'administrateur. Les cartes peuvent également être sélectionnées pour obtenir des informations plus détaillées.
+-**Critères d'acceptation :**
+-	Pouvoir créer, modifier et supprimer une annonce.
+
+### US 2.2 - Filtrage des Annonces d'Offre d'Emploi
+-**Titre :** En tant que Candidat et Administrateur, je souhaite pouvoir appliquer des filtres sur les annonces d'offre d'emploi.
+-**Code Unique :** US 2.2
+-**Valeur pour le client :** Permet aux candidats de filtrer les offres selon leurs préférences.
+-**Description :** Un menu de filtre est disponible sur le fil d'actualité, permettant aux utilisateurs de choisir le type d'offre qui convient à chaque candidat. Les offres sont triées selon ces critères, et si aucune offre correspondante n'est trouvée, un message indique qu'il n'y a rien à proposer.
+-**Critères d'acceptation :** 
+-	Pouvoir trier toutes les publications selon certains critères.
+
+### US 2.3 - Affichage Complet des Annonces d'Offre d'Emploi
+-**Titre :** En tant que Candidat et Administrateur, je souhaite pouvoir lire plus de détails sur les annonces d'offre d'emploi.
+-**Code Unique :** US 2.3
+-**Valeur pour le client :** Fournit plus d'informations sur les annonces, améliorant l'expérience utilisateur.
+-**Description :** Les utilisateurs peuvent cliquer sur une annonce pour afficher toutes les informations complémentaires cachées. L'annonce s'affiche en grand écran, offrant une vue complète de l'offre.
+-**Critères d'acceptation :**
+-	Pouvoir avoir plus d'infos à propos d'une offre.
+-	L'annonce s'affiche en grand écran avec une vue complète de l'offre.
+
+### US 2.4 - Ajout d'Offres d'Emploi aux Favoris
+-**Titre :** En tant que Candidat, je souhaite pouvoir ajouter une offre d'emploi dans mes favoris pour la retrouver plus facilement.
+-**Code Unique :** US 2.4
+-**Valeur pour le client :** Offre aux candidats un suivi des offres qui les intéressent, facilitant la recherche.
+-**Description :** Les utilisateurs peuvent cliquer sur un bouton pour ajouter les annonces à une liste de favoris, accessible soit dans un menu dédié, soit en appliquant un filtre qui affiche uniquement les favoris.
+-**Critères d'acceptation :**
+-	Pouvoir retrouver les favoris en moins de 2 clics, sous forme de liste distincte.
+
 
 ## User Stories de l'Epic 3 : Candidature et Sélection
 
