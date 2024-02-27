@@ -110,3 +110,76 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
   - Le planning mis à jour est immédiatement visible par l'étudiant.
   - L'étudiant peut visualiser et gérer ses engagements à partir de son planning.
 
+## User Stories de l'Epic 4 : Communication Proxideal
+
+### US4.1 - Notifications de Nouveaux Shifts
+- **Titre :** Recevoir des notifications pour les nouveaux shifts correspondant à mon profil.
+- **Code Unique :** US4.1
+- **Valeur pour le client :** Permet de rester informé des nouvelles opportunités professionnelles et de postuler rapidement.
+- **Description :** L'utilisateur reçoit une notification dès qu'un nouveau shift compatible avec son profil est disponible, facilitant ainsi la prise de décision et la candidature rapide.
+- **Critères d'acceptation :**
+  - Les notifications sont envoyées en temps réel.
+  - Les détails du shift sont inclus dans la notification.
+  - Un lien direct vers le shift est disponible pour une candidature rapide.
+
+### US4.2 - Notifications de Validation de Shifts
+- **Titre :** Être notifié lorsque mes candidatures sont validées par l'employeur.
+- **Code Unique :** US4.2
+- **Valeur pour le client :** Garantit que l'utilisateur est informé des changements dans son emploi du temps et des shifts confirmés.
+- **Description :** L'utilisateur reçoit une notification dès qu'un shift pour lequel il a postulé est validé par l'employeur, lui fournissant ainsi une mise à jour en temps réel de son emploi du temps.
+- **Critères d'acceptation :**
+  - Les notifications sont envoyées dès que le statut du shift change.
+  - Les détails du shift validé sont inclus dans la notification.
+  - Les notifications sont claires et faciles à comprendre.
+
+### US4.3 - Notifications de Nouveaux Messages
+- **Titre :** Recevoir des notifications pour les nouveaux messages dans la fonction de chat.
+- **Code Unique :** US4.3
+- **Valeur pour le client :** Assure une communication rapide et efficace avec les employeurs et les collègues.
+- **Description :** L'utilisateur reçoit une notification dès qu'il reçoit un nouveau message dans la fonction de chat de l'application, lui permettant ainsi de répondre rapidement aux demandes ou aux questions.
+- **Critères d'acceptation :**
+  - Les notifications sont envoyées en temps réel.
+  - Les messages sont clairement identifiés dans la notification.
+  - Un accès direct à la conversation est disponible depuis la notification.
+
+### US4.4 - Personnalisation des Notifications
+- **Titre :** Pouvoir activer ou désactiver les notifications selon mes préférences.
+- **Code Unique :** US4.4
+- **Valeur pour le client :** Offre une expérience utilisateur personnalisée et adaptée à ses besoins.
+- **Description :** L'utilisateur peut choisir quels événements déclenchent des notifications et les activer ou désactiver selon ses préférences.
+- **Critères d'acceptation :**
+  - Une interface conviviale permet à l'utilisateur de gérer ses préférences de notification.
+  - Les modifications des préférences sont prises en compte immédiatement.
+  - Les différentes catégories de notification sont clairement présentées.
+
+### US4.5 - Consultation des Notifications
+- **Titre :** Accéder à toutes les notifications dans une section dédiée de l'application.
+- **Code Unique :** US4.5
+- **Valeur pour le client :** Permet de retrouver facilement les informations importantes concernant les shifts et les communications.
+- **Description :** L'utilisateur peut consulter toutes ses notifications dans une section dédiée de l'application, offrant ainsi une vue d'ensemble de ses activités récentes.
+- **Critères d'acceptation :**
+  - Les notifications sont organisées de manière chronologique.
+  - Un accès direct aux détails des événements associés est disponible.
+  - Les notifications peuvent être marquées comme lues ou archivées.
+
+### US4.6 - Ouverture Automatique de Conversations Chat
+- **Titre :** Lancer une conversation chat automatiquement après la validation d'un shift.
+- **Code Unique :** US4.6
+- **Valeur pour le client :** Facilite la communication et la coordination avant le début d'un shift.
+- **Description :** Une fois qu'un shift est validé, une conversation chat est automatiquement ouverte avec les employés concernés et l'intermédiaire ou le business.
+- **Critères d'acceptation :**
+  - La conversation chat est créée avec les participants pertinents.
+  - Les utilisateurs sont notifiés de l'ouverture de la conversation.
+  - Un accès direct à la conversation est disponible depuis la notification.
+
+### US4.7 - Notifications de Rappel pour les Shifts
+- **Titre :** Recevoir une notification de rappel avant le début d'un shift.
+- **Code Unique :** US4.7
+- **Valeur pour le client :** Évite les oublis et assure une présence ponctuelle aux engagements professionnels.
+- **Description :** L'utilisateur reçoit une notification de rappel avant le début d'un shift pour lequel il a été sélectionné, l'aidant ainsi à se préparer et à être présent à temps.
+- **Critères d'acceptation :**
+  - La notification est envoyée à temps pour permettre une préparation adéquate.
+  - Les détails du shift sont inclus dans la notification.
+  - Les utilisateurs peuvent définir le moment de la notification de rappel.
+
+
