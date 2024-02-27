@@ -184,7 +184,7 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 - **Valeur pour le client :** Permet la gestion flexible des annonces d'emploi.
 - **Description :** Des cartes/publications pour chaque offre d'emploi sont répertoriées dans un fil d'actualité, affichant des informations telles que le gain possible, les dates et heures de prestations, le lieu, et le nom de l'entreprise. Chaque carte peut être modifiée par l'entreprise émettrice et l'administrateur. Les cartes peuvent également être sélectionnées pour obtenir des informations plus détaillées.
 - **Critères d'acceptation :**
--	Pouvoir créer, modifier et supprimer une annonce.
+    * Pouvoir créer, modifier et supprimer une annonce.
 
 ### US 2.2 - Filtrage des Annonces d'Offre d'Emploi
 - **Titre :** En tant que Candidat et Administrateur, je souhaite pouvoir appliquer des filtres sur les annonces d'offre d'emploi.
@@ -192,7 +192,7 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 - **Valeur pour le client :** Permet aux candidats de filtrer les offres selon leurs préférences.
 - **Description :** Un menu de filtre est disponible sur le fil d'actualité, permettant aux utilisateurs de choisir le type d'offre qui convient à chaque candidat. Les offres sont triées selon ces critères, et si aucune offre correspondante n'est trouvée, un message indique qu'il n'y a rien à proposer.
 - **Critères d'acceptation :** 
--	Pouvoir trier toutes les publications selon certains critères.
+    * Pouvoir trier toutes les publications selon certains critères.
 
 ### US 2.3 - Affichage Complet des Annonces d'Offre d'Emploi
 - **Titre :** En tant que Candidat et Administrateur, je souhaite pouvoir lire plus de détails sur les annonces d'offre d'emploi.
@@ -200,8 +200,8 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 - **Valeur pour le client :** Fournit plus d'informations sur les annonces, améliorant l'expérience utilisateur.
 - **Description :** Les utilisateurs peuvent cliquer sur une annonce pour afficher toutes les informations complémentaires cachées. L'annonce s'affiche en grand écran, offrant une vue complète de l'offre.
 - **Critères d'acceptation :**
--	Pouvoir avoir plus d'infos à propos d'une offre.
--	L'annonce s'affiche en grand écran avec une vue complète de l'offre.
+    * Pouvoir avoir plus d'infos à propos d'une offre.
+    * L'annonce s'affiche en grand écran avec une vue complète de l'offre.
 
 ### US 2.4 - Ajout d'Offres d'Emploi aux Favoris
 - **Titre :** En tant que Candidat, je souhaite pouvoir ajouter une offre d'emploi dans mes favoris pour la retrouver plus facilement.
@@ -209,7 +209,7 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 - **Valeur pour le client :** Offre aux candidats un suivi des offres qui les intéressent, facilitant la recherche.
 - **Description :** Les utilisateurs peuvent cliquer sur un bouton pour ajouter les annonces à une liste de favoris, accessible soit dans un menu dédié, soit en appliquant un filtre qui affiche uniquement les favoris.
 - **Critères d'acceptation :**
--	Pouvoir retrouver les favoris en moins de 2 clics, sous forme de liste distincte.
+    * Pouvoir retrouver les favoris en moins de 2 clics, sous forme de liste distincte.
 
 
 ## User Stories de l'Epic 3 : Candidature et Sélection
