@@ -41,9 +41,9 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 
 - **Entreprises :** Elles obtiennent une réponse rapide à leurs offres d'emploi, avec une visibilité claire sur les étudiants qui ont accepté les offres. Cela permet une planification plus efficace et une mise en œuvre rapide des projets ou des tâches temporaires.
 
-## User Stories de l'Epic 3 : Candidature et Sélection
+### User Stories de l'Epic 3 : Candidature et Sélection
 
-### US3.1 - Acceptation d'Offres par les Étudiants
+#### US3.1 - Acceptation d'Offres par les Étudiants
 - **Titre :** En tant qu'étudiant, je souhaite accepter une offre d'emploi afin d'intégrer cet engagement dans mon planning.
 - **Code Unique :** US3.1
 - **Valeur pour le client :** Permet aux étudiants de sélectionner facilement les opportunités professionnelles qui correspondent à leurs disponibilités et préférences.
@@ -54,7 +54,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
   - L'acceptation de l'offre met à jour le statut de l'offre et notifie l'entreprise.
   - L'engagement est automatiquement intégré dans le planning de l'étudiant.
 
-### US3.2 - Refus d'Offres par les Étudiants
+#### US3.2 - Refus d'Offres par les Étudiants
 - **Titre :** En tant qu'étudiant, je souhaite ignorer une offre d'emploi qui ne m'intéresse pas afin de ne pas l'intégrer dans mon planning.
 - **Code Unique :** US3.2
 - **Valeur pour le client :** Offre aux étudiants la flexibilité de refuser les offres qui ne correspondent pas à leurs intérêts ou disponibilités sans impact négatif.
@@ -64,7 +64,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
   - Ignorer une offre ne l'intègre pas dans le planning de l'étudiant.
   - Aucune notification de refus n'est envoyée à l'entreprise.
 
-### US3.3 - Notifications de Statut pour Offres Acceptées
+#### US3.3 - Notifications de Statut pour Offres Acceptées
 - **Titre :** En tant qu'étudiant, je souhaite recevoir des notifications sur le statut de mes offres acceptées pour rester informé des prochaines étapes.
 - **Code Unique :** US3.3
 - **Valeur pour le client :** Assure que les étudiants restent informés de l'état de leurs engagements et de toute action requise de leur part.
@@ -74,7 +74,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
   - Les notifications fournissent des informations claires sur les prochaines étapes ou confirmations.
   - L'étudiant peut accéder à un historique des notifications reçues.
 
-### US3.4 - Intégration des Engagements dans le Planning des Étudiants
+#### US3.4 - Intégration des Engagements dans le Planning des Étudiants
 - **Titre :** En tant qu'étudiant, je souhaite que mes engagements acceptés soient automatiquement intégrés dans mon planning.
 - **Code Unique :** US3.4
 - **Valeur pour le client :** Simplifie la gestion du temps et assure que les étudiants ont une vue d'ensemble claire de leurs engagements professionnels.
