@@ -19,6 +19,46 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 # 2. EPICs
 
+## Epic 1 : Profils
+
+**Objectif principal :** Cette epic story vise à offrir une expérience utilisateur fluide et sécurisée pour les entreprises et les candidats. Cette epic englobe la création, la gestion et l'authentification des comptes utilisateurs et administrateurs, permettant ainsi l'accès à toutes les fonctionnalités offertes par notre plateforme.
+
+**Fonctionnalités clés :**
+
+1. **Création de Compte :** Permettre aux utilisateurs, qu'ils soient des entreprises ou des candidats, de s'inscrire sur la plateforme en fournissant des informations de base telles que leur nom, leur adresse e-mail et un mot de passe sécurisé. Cette étape est cruciale pour établir une identité unique sur la plateforme.
+
+2. **Authentification et Vérification :** Mettre en place un processus d'authentification robuste, incluant la vérification des adresses e-mail pour garantir la légitimité des comptes créés. Cela renforce la sécurité et réduit les risques liés aux activités frauduleuses.
+
+3. **Création de Profil Entreprise :** Permettre aux entreprises de créer des profils détaillés en fournissant des informations telles que le nom de l'entreprise, le secteur d'activité, l'adresse, le numéro de téléphone, le logo, etc. Cela permettra aux entreprises de présenter leur identité de manière professionnelle sur la plateforme.
+
+4. **Création de Profil Candidat :** Offrir aux candidats la possibilité de créer des profils complets en incluant des détails sur leur expérience professionnelle, leurs compétences, leur expérience, leur CV, etc. Ceci permettra aux candidats de mettre en valeur leur parcours professionnel et de se présenter de manière attrayante aux employeurs potentiels.
+
+5. **Gestion de Compte :** Fournir aux utilisateurs des fonctionnalités de gestion de compte telles que la modification des informations personnelles, la réinitialisation du mot de passe et la suppression du compte. Cette flexibilité garantit aux utilisateurs un contrôle total sur leurs données et leur expérience sur la plateforme.
+
+6. **Gestion des Utilisateurs :** Permettre aux administrateurs d'accéder à un tableau de bord de gestion des utilisateurs où ils peuvent voir une liste complète des utilisateurs enregistrés, vérifier leur statut d'authentification et effectuer des actions telles que la désactivation ou la suppression de comptes en cas de non-respect des conditions d'utilisation.
+
+7. **Statistiques administrateurs :** Offrir aux administrateurs une page avec des statistiques sur les entreprises, les candidats et les salaires. Cela inclut le nombre d'entreprises inscrites, les domaines d'expertise des candidats les plus recherchés, les salaires moyens par secteur, etc. Ces données aident les administrateurs à prendre des décisions éclairées et à adapter la plateforme aux besoins du marché.
+
+**Valeur ajoutée pour le client :**
+
+1. **Expérience utilisateur améliorée :** En fournissant une plateforme avec un processus d'inscription simple et une gestion de compte flexible, les entreprises et les candidats peuvent facilement accéder et utiliser les fonctionnalités offertes, ce qui améliore leur expérience globale.
+
+2. **Sécurité renforcée :** Grâce à un processus d'authentification robuste et des vérifications de profil, les risques liés aux activités frauduleuses sont réduits, ce qui renforce la confiance des clients dans la plateforme.
+
+3. **Profils professionnels :** Les entreprises peuvent créer des profils détaillés qui présentent leur identité de manière professionnelle, ce qui les aide à attirer des candidats de qualité. De même, les candidats peuvent mettre en valeur leur expérience et leurs compétences de manière attrayante pour les employeurs potentiels.
+
+4. **Contrôle et gestion des données :** Les utilisateurs ont un contrôle total sur leurs informations personnelles et peuvent facilement les gérer, ce qui renforce leur confiance dans la confidentialité et la sécurité de leurs données.
+
+**Valeur ajoutée pour les utilisateurs :**
+
+1. **Facilité d'inscription et d'accès au compte :** Les utilisateurs peuvent s'inscrire facilement et accéder à leur compte en utilisant un processus simple et intuitif, ce qui leur permet de commencer à utiliser la plateforme rapidement.
+
+2. **Gestion de profil personnalisée :** Les utilisateurs peuvent créer des profils détaillés qui représentent fidèlement leurs compétences et leur expérience, ce qui améliore leurs chances d'attirer l'attention des employeurs ou des entreprises.
+
+3. **Sécurité et confidentialité des données :** Les utilisateurs ont la possibilité de réinitialiser leur mot de passe en cas d'oubli et de supprimer leur compte en toute confiance, ce qui garantit la sécurité et la confidentialité de leurs informations personnelles.
+
+4. **Visibilité et transparence :** Les utilisateurs ont accès à des informations détaillées sur les entreprises et les statistiques du marché, ce qui leur permet de prendre des décisions éclairées en matière d'emploi ou de recrutement.
+
 ## Epic 3 : Candidature et Sélection 
 
 **Objectif Principal :** Optimiser le processus par lequel les étudiants répondent aux offres d'emploi, de l'acceptation de l'offre à l'intégration de l'engagement dans leur planning. Cet Epic vise à simplifier et accélérer le recrutement en permettant une interaction directe et efficace entre les étudiants et les entreprises.
@@ -66,6 +106,60 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 
 
 # 3. User Stories
+
+## User Stories de l'Epic 1 : Profils
+
+### US1.1 Inscription du client
+   - **Code unique :** US1.1
+   - **Description :** En tant qu'utilisateur, j’aimerais pouvoir m'inscrire sur la plateforme en fournissant mes informations de base telles que mon adresse mail et un mot de passe, afin de créer mon compte et recevoir un mail contenant un lien permettant de confirmer mon adresse e-mail, afin de valider mon compte.
+   - **Critères d’acceptation :**
+     - L’utilisateur sait se connecter à son profil
+     - L’utilisateur a accès à ses données
+     - L’utilisateur reçoit bien un mail de vérification
+
+### US1.2 Inscription de l’entreprise
+   - **Code unique :** US1.2
+   - **Description :** En tant qu'utilisateur, je veux pouvoir créer un profil d'entreprise en fournissant des informations telles que le nom de l'entreprise, le secteur d'activité, l'adresse, le numéro de téléphone, le logo, etc., afin de représenter mon entreprise sur la plateforme.
+   - **Critères d’acceptation :**
+     - L’entreprise sait se connecter à son profil
+     - L’utilisateur a accès à ses données
+     - Les utilisateurs voient les informations de l’entreprise sur l’application
+
+### US1.3 Création du profil du client
+   - **Code unique :** U1.3
+   - **Description :** En tant qu'utilisateur, je veux pouvoir créer un profil de candidat en fournissant des informations telles que mon expérience professionnelle, mes compétences, mon éducation, mon CV, etc., afin de présenter mon profil aux entreprises sur la plateforme.
+   - **Critères d’acceptation :**
+     - L’utilisateur et les entreprises ont accès au profil
+     - L’utilisateur sait modifier son profil
+     - L’utilisateur sait intégrer son CV à son profil
+
+### US1.4 Réinitialisation du mot de passe
+   - **Code unique :** U1.4
+   - **Description :** En tant qu'utilisateur, je veux pouvoir réinitialiser mon mot de passe en cas d'oubli, en recevant un e-mail contenant un lien sécurisé me permettant de définir un nouveau mot de passe, afin de récupérer l'accès à mon compte.
+   - **Critères d’acceptation :**
+     - L’utilisateur reçoit bien un mail avec un lien sécurisé
+     - L’ancien mot de passe est remplacé par le nouveau
+
+### US1.5 Suppression du compte
+   - **Code unique :** U1.5
+   - **Description :** En tant qu'utilisateur, je veux avoir la possibilité de supprimer mon compte si je le souhaite, en ayant la certitude que toutes mes informations personnelles seront effacées de manière sécurisée de la plateforme, afin de garantir ma confidentialité et ma sécurité.
+   - **Critères d’acceptation :**
+     - L’utilisateur ne sait plus se connecter à son profil
+     - L’utilisateur ne reçoit plus de notification du site
+
+### US1.6 Dashboard admin
+   - **Code unique :** U1.6
+   - **Description :** En tant qu'administrateur, je veux pouvoir accéder à des statistiques sur l'utilisation de la plateforme, telles que le nombre total d'entreprises et de candidats inscrits, les tendances d'inscription, les domaines d'expertise les plus populaires chez les candidats, les salaires moyens par secteur, etc., afin de mieux comprendre l'écosystème de la plateforme et d'adapter les stratégies en conséquence.
+   - **Critères d’acceptation :**
+     - L’administrateur a accès à un tableau récapitulatif des statistiques
+     - L’administrateur voit les modifications en temps réel
+
+### US1.7 Vérifications des profils
+   - **Code unique :** U1.7
+   - **Description :** En tant qu'administrateur, je veux pouvoir vérifier et approuver les profils d'entreprise nouvellement créés sur la plateforme, afin de garantir leur légitimité et de maintenir la qualité des entreprises présentes.
+   - **Critères d’acceptation :**
+     - L’administrateur peut accepter ou refuser une entreprise
+     - L’administrateur a accès à des informations spéciales pour authentifier l’entreprise
 
 ## User Stories de l'Epic 3 : Candidature et Sélection
 
