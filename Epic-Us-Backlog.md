@@ -110,7 +110,8 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
   - Le planning mis à jour est immédiatement visible par l'étudiant.
   - L'étudiant peut visualiser et gérer ses engagements à partir de son planning.
 
-## User Stories de l'Epic 4 : Communication Proxideal
+
+## User Stories de l'Epic 4 : Communication
 
 ### US4.1 - Notifications de Nouveaux Shifts
 - **Titre :** Recevoir des notifications pour les nouveaux shifts correspondant à mon profil.
