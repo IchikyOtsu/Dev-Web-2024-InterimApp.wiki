@@ -69,9 +69,25 @@ Enfin, PostgreSQL prend en charge les transactions ACID (Atomicité, Consistence
 
 ## 3.1 Justification du choix 
 ### Solid JS
-La où React utilise un DOM Virtuel et un algorythme de comparaison pour mettre à jour le DOM, Solid JS utilise utilise des primitives afin
-		de gérer les états des différents objets et utilise son compilateur pour mettre à jour. Ce qui a pour effet de ne pas devoir 
-                raffraichir tout le DOM ainsi que cela ne nécessite pas de DOM Virtuel.
+SolidJS, un framework JavaScript relativement récent, présente plusieurs caractéristiques attrayantes pour les développeurs. Voici quelques raisons de choisir SolidJS par rapport à d'autres frameworks :
+
+- Pas de Rerendering des Composants:
+  Contrairement à de nombreux autres frameworks, les composants SolidJS ne se réexécutent pas entièrement lorsqu'un état change. Seules les expressions JSX et les primitives utilisées sont évaluées à nouveau. Cela signifie qu'il n'y a pas de fermetures obsolètes ni de règles Hook à gérer, simplifiant ainsi la gestion de l'état et améliorant les performances.
+
+- Proxies en Lecture Seule:
+  SolidJS utilise des proxies en lecture seule pour gérer la réactivité. Cela permet un contrôle plus précis sur la propagation des changements d'état. Plutôt que de compter sur la magie implicite, SolidJS encourage l'explicitation des dépendances et des modifications d'état.
+
+- Pas de isSignal / isObservable / isRef:
+  Contrairement à d'autres frameworks, SolidJS n'a pas besoin de méthodes spécifiques pour vérifier si une valeur est réactive. Tout est géré de manière transparente grâce à la réactivité basée sur les proxies.
+
+- Mises à Jour Synchrones:
+  SolidJS garantit que les mises à jour d'état sont synchrones. Cela facilite la prévisibilité du comportement de l'application et évite les problèmes de rendu asynchrone.
+
+- Pas de Désabonnement:
+  Contrairement à certains frameworks, SolidJS n'a pas de mécanisme explicite de désabonnement. Les composants sont automatiquement nettoyés lorsque leur utilisation n'est plus nécessaire, simplifiant ainsi la gestion de la mémoire.
+
+De plus, SolidJS se distingue par ses performances impressionnantes, surpassant d'autres frameworks populaires en termes de vitesse de rendu et d'utilisation de la mémoire. Si vous recherchez un framework léger, moderne et performant, SolidJS pourrait être un excellent choix.
+
 
 
 
