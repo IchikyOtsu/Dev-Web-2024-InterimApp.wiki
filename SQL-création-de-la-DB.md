@@ -69,4 +69,43 @@ CREATE TABLE Notifications (
   -- ou si c'est l'ID d'Entreprise:
   -- FOREIGN KEY (ID_destinataire) REFERENCES Entreprise(ID_entreprise)
 );
+
+
+
+
+-- Insertion de données dans la table Entreprise
+INSERT INTO Entreprise (Nom_entreprise) VALUES ('Proxideal SA');
+
+-- Insertion de données dans la table Annonces
+INSERT INTO Annonces (ID_entreprise, Titre, Periode, Description, Tarif) VALUES 
+(1, 'Developpeur Full Stack', '3 mois', 'Développement d''une application web complète', 4500.00),
+(1, 'Data Analyst', '6 mois', 'Analyse de grandes quantités de données', 5000.00);
+
+-- Insertion de données dans la table Candidats
+INSERT INTO Candidats (Nom, Prenom) VALUES 
+('Dupont', 'Jean'),
+('Durand', 'Marie');
+
+-- Insertion de données dans la table Profils_Candidats
+INSERT INTO Profils_Candidats (ID_Candidat, CV, Competences, Documents_necessaires, Photo) VALUES 
+(1, 'CV de Jean Dupont', 'Python, SQL, JavaScript', 'Diplome, Lettre de motivation', 'photo_jean.jpg'),
+(2, 'CV de Marie Durand', 'R, Python, Tableau', 'Diplome, Lettre de recommandation', 'photo_marie.jpg');
+
+-- Insertion de données dans la table Postulations
+INSERT INTO Postulations (ID_candidat, ID_annonce, Etat_postulation) VALUES 
+(1, 1, 'En attente'),
+(2, 2, 'Acceptée');
+
+-- Insertion de données dans la table Contrats
+INSERT INTO Contrats (ID_entreprise, ID_candidat, Etat_contrat, Contenu, Date_signature) VALUES 
+(1, 1, 'Signé', 'Contenu du contrat pour Jean Dupont', '2023-07-01'),
+(1, 2, 'Signé', 'Contenu du contrat pour Marie Durand', '2023-08-01');
+
+-- Insertion de données dans la table Notifications
+-- Supposons que l'ID_destinataire fait référence à l'ID d'un Candidat
+INSERT INTO Notifications (ID_destinataire, Type_notification, Contenu, Date) VALUES 
+(1, 'Alerte', 'Votre entretien est prévu demain à 10h.', '2023-07-01'),
+(2, 'Rappel', 'N''oubliez pas de signer votre contrat.', '2023-08-01');
+
+
 ```
