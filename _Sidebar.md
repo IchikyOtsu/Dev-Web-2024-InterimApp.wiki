@@ -7,7 +7,7 @@
    - [Description du client](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/Analyse-des-besoins#1-description-du-client)
    - [Description du projet](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/Analyse-des-besoins#2-description-du-projet)
 
-   [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/EphecLLN/Dev-Web-2024/wiki/Epic-Us-Backlog)
+   [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/EphecLLN/Dev-Web-2024-InterimApp/wiki/Epic-Us-Backlog)
 
    [2.c Choix technologiques et justifications](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/Choix-technologiques)
 
