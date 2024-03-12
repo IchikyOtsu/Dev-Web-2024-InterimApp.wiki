@@ -126,17 +126,17 @@ Faciliter la communication entre les étudiants, les employeurs et les interméd
 Cet epic vise à mettre en place les outils nécessaires pour assurer une gestion administrative efficace des utilisateurs sur la plateforme, permettant ainsi aux administrateurs de contrôler les comptes et les activités des utilisateurs de manière transparente et sécurisée.
 
 **Fonctionnalités Clés :**
-1.Validation des Profils Utilisateurs : Permettre aux administrateurs de valider les profils des utilisateurs en attente, en examinant les informations fournies, en approuvant ou rejetant les profils, et en notifiant les utilisateurs en cas de rejet avec les raisons appropriées.
-2.Gestion des Comptes Utilisateurs : Offrir aux administrateurs la capacité de gérer les comptes des utilisateurs, y compris leur désactivation si nécessaire, afin de maintenir la sécurité et l'intégrité de la plateforme.
-3.Réponse aux Requêtes et Plaintes des Utilisateurs : Permettre aux administrateurs de recevoir et de traiter les requêtes et plaintes des utilisateurs concernant leurs comptes, en communiquant avec les utilisateurs, en résolvant les problèmes soulevés et en prenant les mesures nécessaires pour assurer la satisfaction des utilisateurs.
-4.Suivi des Activités Utilisateurs : Offrir aux administrateurs un journal d'activité qui enregistre toutes les actions effectuées sur les comptes utilisateurs, telles que la validation de profils, la désactivation de comptes, etc., pour surveiller les changements et identifier toute activité suspecte.
-5.Gestion des Autorisations et des Rôles : Donner aux administrateurs la possibilité de modifier les autorisations et les rôles des utilisateurs sur la plateforme, pour contrôler l'accès et les privilèges des utilisateurs en fonction des besoins de l'entreprise.
-6.Statistiques d'Utilisation de la Plateforme : Fournir aux administrateurs des statistiques d'utilisation de la plateforme par les utilisateurs, telles que le nombre d'utilisateurs actifs, les fonctionnalités les plus utilisées, etc., pour obtenir des informations précieuses sur l'utilisation de la plateforme.
+1. Validation des Profils Utilisateurs : Permettre aux administrateurs de valider les profils des utilisateurs en attente, en examinant les informations fournies, en approuvant ou rejetant les profils, et en notifiant les utilisateurs en cas de rejet avec les raisons appropriées.
+2. Gestion des Comptes Utilisateurs : Offrir aux administrateurs la capacité de gérer les comptes des utilisateurs, y compris leur désactivation si nécessaire, afin de maintenir la sécurité et l'intégrité de la plateforme.
+3. Réponse aux Requêtes et Plaintes des Utilisateurs : Permettre aux administrateurs de recevoir et de traiter les requêtes et plaintes des utilisateurs concernant leurs comptes, en communiquant avec les utilisateurs, en résolvant les problèmes soulevés et en prenant les mesures nécessaires pour assurer la satisfaction des utilisateurs.
+4. Suivi des Activités Utilisateurs : Offrir aux administrateurs un journal d'activité qui enregistre toutes les actions effectuées sur les comptes utilisateurs, telles que la validation de profils, la désactivation de comptes, etc., pour surveiller les changements et identifier toute activité suspecte.
+5. Gestion des Autorisations et des Rôles : Donner aux administrateurs la possibilité de modifier les autorisations et les rôles des utilisateurs sur la plateforme, pour contrôler l'accès et les privilèges des utilisateurs en fonction des besoins de l'entreprise.
+6. Statistiques d'Utilisation de la Plateforme : Fournir aux administrateurs des statistiques d'utilisation de la plateforme par les utilisateurs, telles que le nombre d'utilisateurs actifs, les fonctionnalités les plus utilisées, etc., pour obtenir des informations précieuses sur l'utilisation de la plateforme.
 
 **Valeur pour les Clients :**
-•Gestion efficace des utilisateurs : En mettant en place des fonctionnalités de gestion administrative des utilisateurs, les administrateurs peuvent assurer un contrôle efficace et transparent des comptes et des activités des utilisateurs sur la plateforme.
-•Amélioration du support client : La capacité à répondre rapidement et efficacement aux requêtes et plaintes des utilisateurs contribue à améliorer le support client et la satisfaction globale des utilisateurs.
-•Sécurité renforcée : Le suivi des activités des utilisateurs et la possibilité de gérer les autorisations et les rôles contribuent à renforcer la sécurité et l'intégrité de la plateforme.
+* Gestion efficace des utilisateurs : En mettant en place des fonctionnalités de gestion administrative des utilisateurs, les administrateurs peuvent assurer un contrôle efficace et transparent des comptes et des activités des utilisateurs sur la plateforme.
+* Amélioration du support client : La capacité à répondre rapidement et efficacement aux requêtes et plaintes des utilisateurs contribue à améliorer le support client et la satisfaction globale des utilisateurs.
+* Sécurité renforcée : Le suivi des activités des utilisateurs et la possibilité de gérer les autorisations et les rôles contribuent à renforcer la sécurité et l'intégrité de la plateforme.
 
 
 
