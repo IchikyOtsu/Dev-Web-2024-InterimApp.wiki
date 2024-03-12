@@ -349,3 +349,52 @@ Cet epic vise à mettre en place les outils nécessaires pour assurer une gestio
   - Les utilisateurs peuvent définir le moment de la notification de rappel.
 
 
+## User Stories de l'Epic 5 : Gestion Administrative des Utilisateurs
+
+### US5.1 - Validation des Profils Utilisateurs
+* Code unique: US5.1
+* Description : En tant qu'administrateur, je souhaite pouvoir valider les profils des utilisateurs en attente, afin de garantir l'exactitude des informations fournies et d'assurer la qualité des profils utilisateurs sur la plateforme.
+* Critères d'acceptation :
+  * L'administrateur peut accéder à une liste de profils en attente de validation.
+  * L'administrateur peut examiner les informations fournies par les utilisateurs.
+  * L'administrateur peut valider ou rejeter les profils.
+  * Les utilisateurs sont notifiés en cas de rejet avec les raisons appropriées.
+### US5.2 - Gestion des Comptes Utilisateurs
+* Code unique : US5.2
+* Description : En tant qu'administrateur, je souhaite pouvoir gérer les comptes des utilisateurs, y compris leur désactivation si nécessaire, afin de maintenir la sécurité et l'intégrité de la plateforme.
+* Critères d'acceptation :
+  * L'administrateur peut accéder à une liste de tous les comptes utilisateurs.
+  * L'administrateur peut désactiver les comptes si nécessaire.
+  * Les utilisateurs désactivés ne peuvent plus accéder à la plateforme.
+### US5.3 - Réponse aux Requêtes et Plaintes des Utilisateurs
+* Code unique : US5.3
+* Description : En tant qu'administrateur, je souhaite pouvoir répondre aux requêtes et plaintes des utilisateurs concernant leurs comptes, afin d'améliorer le support client et la satisfaction des utilisateurs.
+* Critères d'acceptation :
+  * L'administrateur reçoit et traite les requêtes et plaintes des utilisateurs.
+  * L'administrateur communique avec les utilisateurs pour résoudre les problèmes soulevés.
+  * Les mesures nécessaires sont prises pour assurer la satisfaction des utilisateurs.
+### US5.4 - Suivi des Activités Utilisateurs
+* Code unique : US5.4
+* Description : En tant qu'administrateur, je souhaite pouvoir accéder à un journal d'activité pour suivre les actions effectuées sur les comptes utilisateurs, afin de surveiller les changements et d'identifier toute activité suspecte.
+* Critères d'acceptation :
+  * L'administrateur peut accéder à un journal d'activité.
+  * Le journal d'activité enregistre toutes les actions effectuées sur les comptes utilisateurs.
+  * L'administrateur peut identifier toute activité suspecte.
+
+### US5.5 -  Gestion des Autorisations et des Rôles
+* Code unique : US5.5
+* Description : En tant qu'administrateur, je souhaite pouvoir modifier les autorisations et les rôles des utilisateurs, afin de contrôler l'accès et les privilèges des utilisateurs sur la plateforme.
+* Critères d'acceptation :
+  * L'administrateur peut modifier les autorisations et les rôles des utilisateurs.
+  * Les modifications sont appliquées correctement aux comptes utilisateurs.
+
+### US5.6 -  Statistiques d'Utilisation de la Plateforme
+* Code unique : US5.6
+* Description : En tant qu'administrateur, je souhaite pouvoir visualiser les statistiques d'utilisation de la plateforme par les utilisateurs, afin d'obtenir des informations précieuses sur l'utilisation de la plateforme.
+* Critères d'acceptation :   
+   * L'administrateur peut accéder aux statistiques d'utilisation de la plateforme.
+   * Les statistiques comprennent des informations telles que le nombre d'utilisateurs actifs, les fonctionnalités les plus utilisées, etc.
+   * Les statistiques sont présentées de manière claire et compréhensible pour l'administrateur.
+
+
+
