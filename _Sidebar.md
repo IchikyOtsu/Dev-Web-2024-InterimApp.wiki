@@ -1,6 +1,6 @@
 # Table des matières
 
-1. [Sujet et Groupe](https://github.com/EphecLLN/Dev-Web-2024-InterimApp/wiki/Home)
+1. [Sujet et Groupe](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki)
 
 2. 
    [2.a Analyse des besoins](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/Analyse-des-besoins)
