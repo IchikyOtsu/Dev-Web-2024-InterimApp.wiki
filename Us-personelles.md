@@ -1,3 +1,9 @@
+
+# 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+## Brice 
+ [US3.3 - Notifications de Statut pour Offres Acceptées](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-perso-EPIC3)
+
+
 # Résumé coaching 5.b
 ```diff
 + Chaque étudiant a bien décrit entièrement et soigneusement sa User story personnelle, comme attendu. 
@@ -26,12 +32,6 @@ Pour rappel, une **US analysée** comporte :
 Fournir également (probablement dans le gestionnaire de tâches) avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, ...
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
-
-# 1. Liste des US personnelles par étudiant avec les liens pour y accéder
-## Brice 
- [US3.3 - Notifications de Statut pour Offres Acceptées](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-perso-EPIC3)
-
-
 
 
 
