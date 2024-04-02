@@ -14,6 +14,7 @@ Cette US assure que les étudiants sont constamment informés de l'évolution de
 Après l'acceptation d'une offre d'emploi par l'étudiant via la plateforme, un système de notifications est mis en place pour informer l'étudiant des mises à jour relatives à cette offre. Ces mises à jour peuvent inclure la confirmation de l'offre par l'entreprise, des informations sur les documents à fournir, des rappels concernant les dates de début, etc. La fonctionnalité doit être intuitive et fournir des informations précises et opportunes pour aider l'étudiant à s'organiser.
 
 ## Maquettes
+![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/5eeb2739-f39b-4dc4-98b9-fe5e1840c9b2)
 
 ## Découpe en US Bien Définie
 Cette US se concentre uniquement sur le système de notifications pour les offres acceptées, un ajout fonctionnel clair et distinct qui enrichit l'expérience utilisateur sur la plateforme.
