@@ -13,7 +13,7 @@ Cette user story assure aux recruteurs une plateforme facile à utiliser pour g�
 Après avoir accédé à leur tableau de bord, les recruteurs peuvent ajouter de nouvelles annonces, modifier les annonces existantes et supprimer les annonces obsolètes. La fonctionnalité doit être intuitive et fournir des options de filtrage et de recherche pour une gestion efficace des annonces.
 
 ## Maquettes:
-
+![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/edaa9882-1cb6-407f-ac0f-b40bdbd0493d)
 
 ## Découpe en US Bien Définie:
 Cette user story se concentre sur la fonctionnalité spécifique de gestion des annonces, offrant une expérience utilisateur distincte et utile.
