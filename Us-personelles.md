@@ -4,7 +4,7 @@
  [US3.3 - Notifications de Statut pour Offres Acceptées](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-perso-EPIC3)
 ## Saifeddine
 [US Personnelle - Gestion des Annonces d'Offre d'Emploi](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-Saifeddine)
-##Aloïs
+## Aloïs
 [US1.4 - Création d'un compte pour les candidats](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-perso-Epic2)
 
 
