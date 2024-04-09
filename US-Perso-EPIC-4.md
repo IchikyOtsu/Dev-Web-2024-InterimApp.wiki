@@ -2,7 +2,7 @@
 
 ## Nom Correct
 
-Accéder à toutes les notifications dans une section dédiée de l'application.
+"En tant qu'utilisateur, je souhaite accéder à toutes les notifications dans une section dédiée de l'application."
 
 ## Code Unique
 
