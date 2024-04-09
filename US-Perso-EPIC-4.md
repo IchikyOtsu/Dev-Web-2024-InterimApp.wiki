@@ -32,5 +32,5 @@ L'utilisateur peut consulter toutes ses notifications dans une section dédiée 
 
 ## Complexité/Durée Estimée
 
-Estimation initiale de la durée : 4 jours.
+Estimation initiale de la durée : 2 jours.
 Cette estimation inclut le développement front-end et back-end, ainsi que des tests approfondis pour assurer la qualité et la fiabilité de la fonctionnalité de consultation des notifications.
