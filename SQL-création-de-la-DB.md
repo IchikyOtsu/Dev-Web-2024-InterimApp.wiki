@@ -1,111 +1,119 @@
 ```
--- Création de la table Entreprise
-CREATE TABLE Entreprise (
-  ID_entreprise SERIAL PRIMARY KEY,
-  Nom_entreprise VARCHAR(255) NOT NULL
+-- Table des utilisateurs
+CREATE TABLE users (
+  id SERIAL PRIMARY KEY,
+  username VARCHAR(255) UNIQUE NOT NULL,
+  email VARCHAR(255) UNIQUE NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  role VARCHAR(20) NOT NULL CHECK (role IN ('user', 'enterprise', 'admin')),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Création de la table Annonces
-CREATE TABLE Annonces (
-  ID_annonce SERIAL PRIMARY KEY,
-  ID_entreprise INT NOT NULL,
-  Titre VARCHAR(255) NOT NULL,
-  Periode VARCHAR(255),
-  Description TEXT,
-  Tarif NUMERIC,
-  FOREIGN KEY (ID_entreprise) REFERENCES Entreprise(ID_entreprise)
+-- Table des entreprises
+CREATE TABLE enterprises (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER UNIQUE NOT NULL REFERENCES users(id),
+  name VARCHAR(255) NOT NULL,
+  description TEXT,
+  logo_url VARCHAR(255),
+  website_url VARCHAR(255),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Création de la table Candidats
-CREATE TABLE Candidats (
-  ID_candidats SERIAL PRIMARY KEY,
-  Nom VARCHAR(255) NOT NULL,
-  Prenom VARCHAR(255) NOT NULL
+-- Table des annonces
+CREATE TABLE adverts (
+  id SERIAL PRIMARY KEY,
+  enterprise_id INTEGER NOT NULL REFERENCES enterprises(id),
+  title VARCHAR(255) NOT NULL,
+  description TEXT NOT NULL,
+  location VARCHAR(255) NOT NULL,
+  start_date DATE NOT NULL,
+  end_date DATE NOT NULL,
+  salary DECIMAL(10, 2) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Création de la table Profils_Candidats
-CREATE TABLE Profils_Candidats (
-  ID_Profil SERIAL PRIMARY KEY,
-  ID_Candidat INT NOT NULL,
-  CV TEXT,
-  Competences TEXT,
-  Documents_necessaires TEXT,
-  Photo TEXT,
-  FOREIGN KEY (ID_Candidat) REFERENCES Candidats(ID_candidats)
+-- Table des candidatures
+CREATE TABLE applications (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES users(id),
+  advert_id INTEGER NOT NULL REFERENCES adverts(id),
+  status VARCHAR(20) NOT NULL CHECK (status IN ('pending', 'accepted', 'rejected')),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Création de la table Postulations
-CREATE TABLE Postulations (
-  ID_postulation SERIAL PRIMARY KEY,
-  ID_candidat INT NOT NULL,
-  ID_annonce INT NOT NULL,
-  Etat_postulation VARCHAR(255),
-  FOREIGN KEY (ID_candidat) REFERENCES Candidats(ID_candidats),
-  FOREIGN KEY (ID_annonce) REFERENCES Annonces(ID_annonce)
+-- Table des messages du chat
+CREATE TABLE chat_messages (
+  id SERIAL PRIMARY KEY,
+  sender_id INTEGER NOT NULL REFERENCES users(id),
+  recipient_id INTEGER NOT NULL REFERENCES users(id),
+  content TEXT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Création de la table Contrats
-CREATE TABLE Contrats (
-  ID_contrat SERIAL PRIMARY KEY,
-  ID_entreprise INT NOT NULL,
-  ID_candidat INT NOT NULL,
-  Etat_contrat VARCHAR(255),
-  Contenu TEXT,
-  Date_signature DATE,
-  FOREIGN KEY (ID_entreprise) REFERENCES Entreprise(ID_entreprise),
-  FOREIGN KEY (ID_candidat) REFERENCES Candidats(ID_candidats)
+-- Table des plannings
+CREATE TABLE schedules (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES users(id),
+  advert_id INTEGER NOT NULL REFERENCES adverts(id),
+  start_time TIMESTAMP NOT NULL,
+  end_time TIMESTAMP NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Création de la table Notifications
-CREATE TABLE Notifications (
-  ID_notification SERIAL PRIMARY KEY,
-  ID_destinataire INT NOT NULL,
-  Type_notification VARCHAR(255) NOT NULL,
-  Contenu TEXT NOT NULL,
-  Date DATE NOT NULL
-  -- Ici, vous devez préciser à quelle table ID_destinataire fait référence.
-  -- Par exemple, si c'est l'ID de Candidats:
-  -- FOREIGN KEY (ID_destinataire) REFERENCES Candidats(ID_candidats)
-  -- ou si c'est l'ID d'Entreprise:
-  -- FOREIGN KEY (ID_destinataire) REFERENCES Entreprise(ID_entreprise)
+-- Table des notifications
+CREATE TABLE notifications (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES users(id),
+  content TEXT NOT NULL,
+  is_read BOOLEAN DEFAULT FALSE,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+```
+```
 
+-- Données pour la table users
+INSERT INTO users (username, email, password_hash, role) VALUES
+  ('john_doe', 'john@example.com', '$2a$10$xKLBw9gqGMo4R.Rt/DNJCOU5Z5O5O5O5O5O5O5O5O5O5', 'user'),
+  ('jane_smith', 'jane@example.com', '$2a$10$4m8I6eYJY1q1q1q1q1q1q1tIeNwM6Q6Q6Q6Q6Q6Q6Q6', 'user'),
+  ('acme_inc', 'contact@acme.com', '$2a$10$SgzfuE91DJgGgGgGgGgGgGI7EIj50505050505050505', 'enterprise'),
+  ('admin', 'admin@proxideal.com', '$2a$10$jzjzjzjzjzjzjzjzjzjzjzZFZpVp1p1p1p1p1p1p1p1', 'admin');
 
+-- Données pour la table enterprises
+INSERT INTO enterprises (user_id, name, description, logo_url, website_url) VALUES
+  (3, 'Acme Inc.', 'Lorem ipsum dolor sit amet', 'https://example.com/acme-logo.png', 'https://acme.com');
 
+-- Données pour la table adverts
+INSERT INTO adverts (enterprise_id, title, description, location, start_date, end_date, salary) VALUES
+  (1, 'Développeur Web', 'Nous recherchons un développeur web expérimenté', 'Paris', '2023-07-01', '2023-12-31', 3500.00),
+  (1, 'Designer UX/UI', 'Rejoignez notre équipe de design pour créer des expériences utilisateur exceptionnelles', 'Lyon', '2023-08-15', '2024-02-15', 4000.00);
 
--- Insertion de données dans la table Entreprise
-INSERT INTO Entreprise (Nom_entreprise) VALUES ('Proxideal SA');
+-- Données pour la table applications
+INSERT INTO applications (user_id, advert_id, status) VALUES
+  (1, 1, 'pending'),
+  (2, 1, 'accepted'),
+  (1, 2, 'rejected');
 
--- Insertion de données dans la table Annonces
-INSERT INTO Annonces (ID_entreprise, Titre, Periode, Description, Tarif) VALUES 
-(1, 'Developpeur Full Stack', '3 mois', 'Développement d''une application web complète', 4500.00),
-(1, 'Data Analyst', '6 mois', 'Analyse de grandes quantités de données', 5000.00);
+-- Données pour la table chat_messages
+INSERT INTO chat_messages (sender_id, recipient_id, content) VALUES
+  (1, 3, 'Bonjour, je suis intéressé par le poste de développeur web'),
+  (3, 1, 'Merci pour votre intérêt, pouvez-vous nous en dire plus sur votre expérience ?'),
+  (2, 3, 'J''ai postulé pour le poste de développeur web, quand puis-je espérer une réponse ?');
 
--- Insertion de données dans la table Candidats
-INSERT INTO Candidats (Nom, Prenom) VALUES 
-('Dupont', 'Jean'),
-('Durand', 'Marie');
+-- Données pour la table schedules
+INSERT INTO schedules (user_id, advert_id, start_time, end_time) VALUES
+  (2, 1, '2023-07-01 09:00:00', '2023-07-01 17:00:00'),
+  (2, 1, '2023-07-02 09:00:00', '2023-07-02 17:00:00'),
+  (2, 1, '2023-07-03 09:00:00', '2023-07-03 17:00:00');
 
--- Insertion de données dans la table Profils_Candidats
-INSERT INTO Profils_Candidats (ID_Candidat, CV, Competences, Documents_necessaires, Photo) VALUES 
-(1, 'CV de Jean Dupont', 'Python, SQL, JavaScript', 'Diplome, Lettre de motivation', 'photo_jean.jpg'),
-(2, 'CV de Marie Durand', 'R, Python, Tableau', 'Diplome, Lettre de recommandation', 'photo_marie.jpg');
-
--- Insertion de données dans la table Postulations
-INSERT INTO Postulations (ID_candidat, ID_annonce, Etat_postulation) VALUES 
-(1, 1, 'En attente'),
-(2, 2, 'Acceptée');
-
--- Insertion de données dans la table Contrats
-INSERT INTO Contrats (ID_entreprise, ID_candidat, Etat_contrat, Contenu, Date_signature) VALUES 
-(1, 1, 'Signé', 'Contenu du contrat pour Jean Dupont', '2023-07-01'),
-(1, 2, 'Signé', 'Contenu du contrat pour Marie Durand', '2023-08-01');
-
--- Insertion de données dans la table Notifications
--- Supposons que l'ID_destinataire fait référence à l'ID d'un Candidat
-INSERT INTO Notifications (ID_destinataire, Type_notification, Contenu, Date) VALUES 
-(1, 'Alerte', 'Votre entretien est prévu demain à 10h.', '2023-07-01'),
-(2, 'Rappel', 'N''oubliez pas de signer votre contrat.', '2023-08-01');
-
-
+-- Données pour la table notifications
+INSERT INTO notifications (user_id, content) VALUES
+  (1, 'Votre candidature pour le poste de développeur web a été reçue'),
+  (2, 'Félicitations, votre candidature pour le poste de développeur web a été acceptée !'),
+  (1, 'Malheureusement, votre candidature pour le poste de designer UX/UI a été rejetée');
 ```
