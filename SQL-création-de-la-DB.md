@@ -116,4 +116,13 @@ INSERT INTO notifications (user_id, content) VALUES
   (1, 'Votre candidature pour le poste de développeur web a été reçue'),
   (2, 'Félicitations, votre candidature pour le poste de développeur web a été acceptée !'),
   (1, 'Malheureusement, votre candidature pour le poste de designer UX/UI a été rejetée');
+
+ALTER TABLE users
+ADD COLUMN enterprise_id INTEGER REFERENCES enterprises(id);
+
+UPDATE users
+SET enterprise_id = CASE
+    WHEN id = 3 THEN 1
+    ELSE NULL
+END;
 ```
