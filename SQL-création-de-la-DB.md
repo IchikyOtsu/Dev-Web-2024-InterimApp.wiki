@@ -74,6 +74,17 @@ CREATE TABLE notifications (
   is_read BOOLEAN DEFAULT FALSE,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+CREATE TABLE user_info (
+    id SERIAL PRIMARY KEY,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    first_name TEXT,
+    last_name TEXT,
+    email TEXT,
+    postal_code TEXT,
+    city TEXT,
+    address TEXT
+);
 ```
 ```
 
