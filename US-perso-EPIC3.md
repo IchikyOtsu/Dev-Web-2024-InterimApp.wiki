@@ -1,40 +1,70 @@
-# US3.3 - Notifications de Statut pour Offres Acceptées
+US3.1 - Acceptation d'Offres par les Étudiants
+==============================================
 
-## Nom Correct
-"En tant qu'étudiant, je souhaite recevoir des notifications sur le statut de mes offres acceptées afin de rester informé des prochaines étapes."
+Titre
+-----
 
-## Code Unique
-US3.3
-> **Note:** L'ordre de priorité peut être ajusté en fonction de l'importance relative des autres US dans le projet.
+En tant qu'étudiant, je souhaite accepter une offre d'emploi afin d'intégrer cet engagement dans mon planning.
 
-## Valeur pour le Client
-Cette US assure que les étudiants sont constamment informés de l'évolution de leurs offres acceptées, leur permettant ainsi de mieux gérer leur emploi du temps et leurs attentes vis-à-vis des opportunités professionnelles saisies.
+Code Unique
+-----------
 
-## Description Textuelle Claire et Complète
-Après l'acceptation d'une offre d'emploi par l'étudiant via la plateforme, un système de notifications est mis en place pour informer l'étudiant des mises à jour relatives à cette offre. Ces mises à jour peuvent inclure la confirmation de l'offre par l'entreprise, des informations sur les documents à fournir, des rappels concernant les dates de début, etc. La fonctionnalité doit être intuitive et fournir des informations précises et opportunes pour aider l'étudiant à s'organiser.
+US3.1
 
-## Maquettes
-![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/5eeb2739-f39b-4dc4-98b9-fe5e1840c9b2)
+Valeur pour le Client
+---------------------
 
-## Découpe en US Bien Définie
-Cette US se concentre uniquement sur le système de notifications pour les offres acceptées, un ajout fonctionnel clair et distinct qui enrichit l'expérience utilisateur sur la plateforme.
+Permet aux étudiants de sélectionner facilement les opportunités professionnelles qui correspondent à leurs disponibilités et préférences.
 
-## Références aux Autres US Liées
-- **US3.1 (Acceptation d'Offres par les Étudiants):** Préalable nécessaire pour que les notifications de statut soient pertinentes.
-- **US3.4 (Intégration des Engagements dans le Planning des Étudiants):** Suit logiquement après la réception de notifications, car l'étudiant organisera son emploi du temps en conséquence.
+Description
+-----------
 
-## Critères d'Acceptation Clairs et Complets
-1. L'étudiant reçoit une notification immédiatement après que l'entreprise a confirmé l'offre acceptée.
-2. Les notifications incluent des informations claires sur les actions suivantes requises de la part de l'étudiant.
-3. L'étudiant a accès à un historique des notifications pour suivre toutes les communications reçues.
-4. En cas d'erreur ou d'absence de notification, un mécanisme de feedback est disponible pour l'étudiant signaler le problème.
+L'étudiant reçoit une offre d'emploi via la plateforme et a la possibilité d'accepter l'offre directement. L'acceptation de l'offre déclenche une mise à jour de statut visible par l'entreprise et l'intégration de l'engagement dans le planning de l'étudiant.
 
-## Découpe en Tâches Techniques
+Critères d'Acceptation
+----------------------
+
+- L'étudiant peut visualiser les détails de l'offre.
+- Un bouton "Accepter l'offre" est disponible et fonctionnel.
+- L'acceptation de l'offre met à jour le statut de l'offre et notifie l'entreprise.
+- L'engagement est automatiquement intégré dans le planning de l'étudiant.
+
+Maquettes
+---------
+
+[Ajouter les maquettes pertinentes ici]
+
+Découpe en US Bien Définie
+--------------------------
+
+Cette US se concentre uniquement sur la fonctionnalité d'acceptation d'offres par les étudiants, un ajout fonctionnel clair et distinct qui enrichit l'expérience utilisateur sur la plateforme.
+
+Références aux Autres US Liées
+------------------------------
+
+- **US3.3 (Notifications de Statut pour Offres Acceptées):** Suit logiquement après l'acceptation de l'offre pour informer l'étudiant des prochaines étapes.
+- **US3.4 (Intégration des Engagements dans le Planning des Étudiants):** Préalable nécessaire pour que l'engagement soit correctement intégré dans le planning de l'étudiant.
+
+Critères d'Acceptation Clairs et Complets
+-----------------------------------------
+
+1. L'étudiant peut accéder à une liste des offres d'emploi disponibles.
+2. Les détails de chaque offre sont clairement affichés (entreprise, description, dates, etc.).
+3. Un bouton "Accepter l'offre" est présent pour chaque offre.
+4. Après avoir accepté une offre, le statut de l'offre est mis à jour pour refléter l'acceptation.
+5. L'entreprise est notifiée de l'acceptation de l'offre par l'étudiant.
+6. L'engagement accepté est automatiquement ajouté au planning de l'étudiant.
+
+Découpe en Tâches Techniques
+----------------------------
+
 - **Prérequis:** Système d'authentification et base de données des offres d'emploi.
-- **Endpoints API:** Endpoint pour récupérer le statut des offres acceptées, endpoint pour envoyer des notifications.
-- **Tables de la DB:** Table des offres d'emploi, table des étudiants, table des notifications.
-- **Librairies utilisées:** Bibliothèque pour gérer les notifications en temps réel (par exemple, WebSocket pour une communication en temps réel).
+- **Endpoints API:** Endpoint pour récupérer les offres disponibles, endpoint pour accepter une offre, endpoint pour mettre à jour le statut d'une offre.
+- **Tables de la DB:** Table des offres d'emploi, table des étudiants, table des plannings.
+- **Librairies utilisées:** Bibliothèque pour gérer les notifications côté entreprise (par exemple, WebSocket pour une communication en temps réel).
 
-## Complexité/Durée Estimée
-- Estimation initiale de la durée : 3 jours.
-- Cette estimation inclut le développement front-end et back-end, ainsi que des tests initiaux pour s'assurer de la fiabilité des notifications.
+Complexité/Durée Estimée
+------------------------
+
+- Estimation initiale de la durée : 2 jours.
+- Cette estimation inclut le développement front-end et back-end, ainsi que des tests initiaux pour s'assurer du bon fonctionnement de l'acceptation des offres.
