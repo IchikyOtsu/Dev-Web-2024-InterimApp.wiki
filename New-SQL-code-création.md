@@ -138,7 +138,6 @@ INSERT INTO notifications (user_id, content) VALUES
 CREATE TABLE user_info (
     id SERIAL PRIMARY KEY,
     user_id INTEGER NOT NULL UNIQUE REFERENCES users(id),
-    email TEXT,
     postal_code TEXT,
     city TEXT,
     address TEXT
@@ -146,9 +145,9 @@ CREATE TABLE user_info (
 
 -- Données pour la table user_info
 INSERT INTO user_info (user_id, email, postal_code, city, address) VALUES
-    (1, 'john@example.com', '75001', 'Paris', '1 Rue de Rivoli'),
-    (2, 'jane@example.com', '69002', 'Lyon', '5 Avenue des Champs Élysées'),
-    (3, 'contact@acme.com', '75008', 'Paris', '10 Rue de la Paix'),
-    (4, 'admin@proxideal.com', '92100', 'Boulogne-Billancourt', '2 Rue des Entrepreneurs');
+    (1, '75001', 'Paris', '1 Rue de Rivoli'),
+    (2, '69002', 'Lyon', '5 Avenue des Champs Élysées'),
+    (3, '75008', 'Paris', '10 Rue de la Paix'),
+    (4, '92100', 'Boulogne-Billancourt', '2 Rue des Entrepreneurs');
 
 ```
