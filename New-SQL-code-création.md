@@ -144,7 +144,7 @@ CREATE TABLE user_info (
 );
 
 -- Données pour la table user_info
-INSERT INTO user_info (user_id, email, postal_code, city, address) VALUES
+INSERT INTO user_info (user_id, postal_code, city, address) VALUES
     (1, '75001', 'Paris', '1 Rue de Rivoli'),
     (2, '69002', 'Lyon', '5 Avenue des Champs Élysées'),
     (3, '75008', 'Paris', '10 Rue de la Paix'),
