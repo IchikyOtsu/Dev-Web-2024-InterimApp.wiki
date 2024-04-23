@@ -33,7 +33,7 @@ INSERT INTO users (username, email, password_hash, first_name, last_name, role) 
 
     ('jane_smith', 'jane@example.com', '$2a$10$4m8I6eYJY1q1q1q1q1q1q1tIeNwM6Q6Q6Q6Q6Q6Q6Q6', 'Jane', 'Smith', 'user'),
 
-    ('acme_inc', 'contact@acme.com', '$2a$10$SgzfuE91DJgGgGgGgGgGgGI7EIj50505050505050505', NULL, NULL, 'enterprise'),
+    ('acme_inc', 'contact@acme.com', '$2a$10$SgzfuE91DJgGgGgGgGgGgGI7EIj50505050505050505', '', '', 'enterprise'),
 
     ('admin', 'admin@proxideal.com', '$2a$10$jzjzjzjzjzjzjzjzjzjzjzZFZpVp1p1p1p1p1p1p1p1', 'Admin', 'Proxideal', 'admin');
 
