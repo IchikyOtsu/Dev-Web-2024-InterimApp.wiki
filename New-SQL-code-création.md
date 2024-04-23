@@ -2,25 +2,17 @@
 -- Table des utilisateurs
 
 CREATE TABLE users (
-
-    id SERIAL PRIMARY KEY,
-
-    username VARCHAR(255) UNIQUE NOT NULL,
-
-    email VARCHAR(255) UNIQUE NOT NULL,
-
-    password_hash VARCHAR(255) NOT NULL,
-
-    first_name TEXT,
-
-    last_name TEXT,
-
-    role VARCHAR(20) NOT NULL CHECK (role IN ('user', 'enterprise', 'admin')),
-
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-
+  id SERIAL PRIMARY KEY,
+  username VARCHAR(255) UNIQUE NOT NULL,
+  email VARCHAR(255) UNIQUE NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  first_name TEXT,
+  last_name TEXT,
+  role VARCHAR(20) NOT NULL CHECK (role IN ('user', 'enterprise', 'admin')),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  CHECK (COALESCE(first_name, '') != ''),
+  CHECK (COALESCE(last_name, '') != '')
 );
 
 -- Données pour la table users
