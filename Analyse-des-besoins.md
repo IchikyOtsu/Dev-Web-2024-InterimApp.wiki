@@ -13,57 +13,54 @@
 + Le client a testé le site et donné son feedback, qui a été pris en compte.
 ```
 
-# 1. Description du Client
+## 1. Description du Client
 
- 
-## 1.1 Présentation du client 
+### 1.1 Présentation du client
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Le client, opère dans le domaine des services de recrutement et de gestion du personnel temporaire. Son entreprise se spécialise dans la mise en relation d'entreprises ayant des besoins de main-d'œuvre ponctuelle avec des travailleurs disponibles pour des missions temporaires.
 
-## 1.2 Contacts avec le client
+### 1.2 Contacts avec le client
 
-### 1.2.1 Organisation des interactions avec le client
+#### 1.2.1 Organisation des interactions avec le client
 
-### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
+Les interactions avec le client ont été organisées régulièrement via des réunions et des échanges d'e-mails pour discuter des progrès du projet et des éventuels ajustements nécessaires.
+
+#### 1.2.2 Compte-rendu de tous les contacts avec le client
+
+| Date       | Éléments discutés                               | Feedback du client                                   |
+|------------|-------------------------------------------------|------------------------------------------------------|
+| 2024-03-20 | Présentation des premières maquettes du site    | Le client a exprimé son enthousiasme pour le design. |
+| 2024-02-27 | Validation des fonctionnalités MVP              | Le client a validé les fonctionnalités proposées.    |
+
+## 2. Description du Projet
+
+### 2.1 Contexte
+
+Le client cherche à développer une plateforme en ligne pour simplifier le processus de recrutement et de gestion du personnel temporaire pour les entreprises.
+
+### 2.2 Description du besoin
+
+L'entreprise gère actuellement ses opérations de recrutement et de gestion de manière manuelle, ce qui entraîne des inefficacités et des retards dans la mise en place des travailleurs temporaires pour ses clients.
+
+### 2.3 Solution imaginée avec le client
+
+En collaboration avec le client, une plateforme en ligne sera développée pour permettre aux entreprises de publier des annonces, aux travailleurs de postuler à ces annonces, et de gérer les aspects financiers et administratifs associés aux missions temporaires.
+
+### 2.4 Objectif / valeur ajoutée du projet pour le client
+
+Développer cette plateforme permettra d'automatiser ses processus de recrutement et de gestion du personnel, ce qui entraînera une réduction des délais de mise en place des travailleurs temporaires et une amélioration globale de l'efficacité opérationnelle.
+
+### 2.5 Contraintes
+
+Les contraintes incluent des exigences technologiques spécifiques, des limitations budgétaires et des délais serrés pour le développement de la plateforme.
+
+### 2.6 Alternatives existantes
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+### 2.7 Objectifs à long terme de ce projet
 
+À long terme, le projet vise à établir une plateforme robuste et évolutive qui deviendra l'outil principal du client pour ses opérations de recrutement et de gestion du personnel temporaire.
 
-# 2. Description du Projet
+### 2.8 Présentation des principes de conception UI et du Design
 
-## 2.1 Contexte
-
-## 2.2. Description du besoin 
-
-_[claire et complète + comment il se débrouille actuellement]_
-
-## 2.3. Solution imaginée avec le client 
-
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
-
-## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
-
-## 2.5. Contraintes 
-
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
-
-## 2.6. Alternatives existantes
- 
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
-
-## 2.7. Objectifs long terme de ce projet 
-
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
-
-## 2.8. Présentation des principes de conception UI et du Design
-
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
-
+Les principes de conception UI visent à rendre l'interface utilisateur intuitive et conviviale, avec des maquettes du site mettant en avant la facilité d'utilisation et la clarté des informations présentées.
