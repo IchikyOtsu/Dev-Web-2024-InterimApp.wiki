@@ -52,14 +52,14 @@ CREATE TABLE adverts (
     start_date DATE NOT NULL,
     end_date DATE NOT NULL,
     salary DECIMAL(10, 2) NOT NULL,
+    status VARCHAR(20) NOT NULL CHECK (status IN ('open', 'closed', 'expired')),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
 -- Données pour la table adverts
-INSERT INTO adverts (enterprise_id, title, description, location, start_date, end_date, salary) VALUES
-    (1, 'Développeur Web', 'Nous recherchons un développeur web expérimenté', 'Paris', '2023-07-01', '2023-12-31', 3500.00),
-    (1, 'Designer UX/UI', 'Rejoignez notre équipe de design pour créer des expériences utilisateur exceptionnelles', 'Lyon', '2023-08-15', '2024-02-15', 4000.00);
+INSERT INTO adverts (enterprise_id, title, description, location, start_date, end_date, salary, status) VALUES
+    (1, 'Développeur Web', 'Nous recherchons un développeur web expérimenté', 'Paris', '2023-07-01', '2023-12-31', 3500.00, 'open'),
+    (1, 'Designer UX/UI', 'Rejoignez notre équipe de design pour créer des expériences utilisateur exceptionnelles', 'Lyon', '2023-08-15', '2024-02-15', 4000.00, 'open');
 
 -- Table des candidatures
 CREATE TABLE applications (
