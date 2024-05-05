@@ -1,35 +1,21 @@
 ```
 -- Table des utilisateurs
-
 CREATE TABLE users (
     id SERIAL PRIMARY KEY,
     username VARCHAR(255) UNIQUE NOT NULL,
     email VARCHAR(255) UNIQUE NOT NULL,
     password_hash VARCHAR(255) NOT NULL,
-    first_name TEXT DEFAULT '', 
+    first_name TEXT DEFAULT '',
     last_name TEXT DEFAULT '',
     role VARCHAR(20) NOT NULL CHECK (role IN ('user', 'enterprise', 'admin')),
+    enterprise_id INTEGER REFERENCES enterprises(id),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
--- Données pour la table users
-
-INSERT INTO users (username, email, password_hash, first_name, last_name, role) VALUES
-
-    ('john_doe', 'john@example.com', '$2a$10$xKLBw9gqGMo4R.Rt/DNJCOU5Z5O5O5O5O5O5O5O5O5O5', 'John', 'Doe', 'user'),
-
-    ('jane_smith', 'jane@example.com', '$2a$10$4m8I6eYJY1q1q1q1q1q1q1tIeNwM6Q6Q6Q6Q6Q6Q6Q6', 'Jane', 'Smith', 'user'),
-
-    ('acme_inc', 'contact@acme.com', '$2a$10$SgzfuE91DJgGgGgGgGgGgGI7EIj50505050505050505', '', '', 'enterprise'),
-
-    ('admin', 'admin@proxideal.com', '$2a$10$jzjzjzjzjzjzjzjzjzjzjzZFZpVp1p1p1p1p1p1p1p1', 'Admin', 'Proxideal', 'admin');
-
 -- Table des entreprises
 CREATE TABLE enterprises (
     id SERIAL PRIMARY KEY,
-    user_id INTEGER UNIQUE NOT NULL REFERENCES users(id),
     name VARCHAR(255) NOT NULL,
     description TEXT,
     logo_url VARCHAR(255),
@@ -37,10 +23,6 @@ CREATE TABLE enterprises (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
--- Données pour la table enterprises
-INSERT INTO enterprises (user_id, name, description, logo_url, website_url) VALUES
-    (3, 'Acme Inc.', 'Lorem ipsum dolor sit amet', 'https://example.com/acme-logo.png', 'https://acme.com');
 
 -- Table des annonces
 CREATE TABLE adverts (
@@ -56,10 +38,6 @@ CREATE TABLE adverts (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
--- Données pour la table adverts
-INSERT INTO adverts (enterprise_id, title, description, location, start_date, end_date, salary, status) VALUES
-    (1, 'Développeur Web', 'Nous recherchons un développeur web expérimenté', 'Paris', '2023-07-01', '2023-12-31', 3500.00, 'open'),
-    (1, 'Designer UX/UI', 'Rejoignez notre équipe de design pour créer des expériences utilisateur exceptionnelles', 'Lyon', '2023-08-15', '2024-02-15', 4000.00, 'open');
 
 -- Table des candidatures
 CREATE TABLE applications (
@@ -71,12 +49,6 @@ CREATE TABLE applications (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Données pour la table applications
-INSERT INTO applications (user_id, advert_id, status) VALUES
-    (1, 1, 'pending'),
-    (2, 1, 'accepted'),
-    (1, 2, 'rejected');
-
 -- Table des messages du chat
 CREATE TABLE chat_messages (
     id SERIAL PRIMARY KEY,
@@ -85,13 +57,6 @@ CREATE TABLE chat_messages (
     content TEXT NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
--- Données pour la table chat_messages
-INSERT INTO chat_messages (sender_id, recipient_id, content) VALUES
-    (1, 3, 'Bonjour, je suis intéressé par le poste de développeur web'),
-    (3, 1, 'Merci pour votre intérêt, pouvez-vous nous en dire plus sur votre expérience ?'),
-    (2, 3, 'J''ai postulé pour le poste de développeur web, quand puis-je espérer une réponse ?');
-
 
 -- Table des plannings
 CREATE TABLE schedules (
@@ -104,12 +69,6 @@ CREATE TABLE schedules (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- Données pour la table schedules
-INSERT INTO schedules (user_id, advert_id, start_time, end_time) VALUES
-    (2, 1, '2023-07-01 09:00:00', '2023-07-01 17:00:00'),
-    (2, 1, '2023-07-02 09:00:00', '2023-07-02 17:00:00'),
-    (2, 1, '2023-07-03 09:00:00', '2023-07-03 17:00:00');
-
 -- Table des notifications
 CREATE TABLE notifications (
     id SERIAL PRIMARY KEY,
@@ -118,12 +77,6 @@ CREATE TABLE notifications (
     is_read BOOLEAN DEFAULT FALSE,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
--- Données pour la table notifications
-INSERT INTO notifications (user_id, content) VALUES
-    (1, 'Votre candidature pour le poste de développeur web a été reçue'),
-    (2, 'Félicitations, votre candidature pour le poste de développeur web a été acceptée !'),
-    (1, 'Malheureusement, votre candidature pour le poste de designer UX/UI a été rejetée');
 
 -- Table des informations utilisateur
 CREATE TABLE user_info (
@@ -134,11 +87,56 @@ CREATE TABLE user_info (
     address TEXT
 );
 
--- Données pour la table user_info
-INSERT INTO user_info (user_id, postal_code, city, address) VALUES
-    (1, '75001', 'Paris', '1 Rue de Rivoli'),
-    (2, '69002', 'Lyon', '5 Avenue des Champs Élysées'),
-    (3, '75008', 'Paris', '10 Rue de la Paix'),
-    (4, '92100', 'Boulogne-Billancourt', '2 Rue des Entrepreneurs');
+-- Trigger pour insérer automatiquement une entrée dans la table user_info lors de la création d'un utilisateur
+CREATE OR REPLACE FUNCTION insert_user_info() RETURNS TRIGGER AS $$
+BEGIN
+    INSERT INTO user_info (user_id) VALUES (NEW.id);
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
 
+CREATE TRIGGER trigger_insert_user_info
+AFTER INSERT ON users
+FOR EACH ROW
+EXECUTE FUNCTION insert_user_info();
+
+-- Données pour la table enterprises
+INSERT INTO enterprises (name, description, logo_url, website_url) VALUES
+    ('Acme Inc.', 'Lorem ipsum dolor sit amet', 'https://example.com/acme-logo.png', 'https://acme.com');
+
+-- Données pour la table users
+INSERT INTO users (username, email, password_hash, first_name, last_name, role, enterprise_id) VALUES
+    ('john_doe', 'john@example.com', '$2a$10$xKLBw9gqGMo4R.Rt/DNJCOU5Z5O5O5O5O5O5O5O5O5', 'John', 'Doe', 'user', NULL),
+    ('jane_smith', 'jane@example.com', '$2a$10$4m8I6eYJY1q1q1q1q1q1q1tIeNwM6Q6Q6Q6Q6Q6Q6Q6', 'Jane', 'Smith', 'user', NULL),
+    ('acme_inc', 'contact@acme.com', '$2a$10$SgzfuE91DJgGgGgGgGgGgGI7EIj50505050505050505', '', '', 'enterprise', 1),
+    ('admin', 'admin@example.com', '$2b$10$5UJD/Dqj.rTNeFbzwqzwu.7brP5p3VVo8W7Zk11JgIRUFOCj1WbKa', 'Admin', 'User', 'admin', NULL);
+
+-- Données pour la table adverts
+INSERT INTO adverts (enterprise_id, title, description, location, start_date, end_date, salary, status) VALUES
+    (1, 'Développeur Web', 'Nous recherchons un développeur web expérimenté', 'Paris', '2023-07-01', '2023-12-31', 3500.00, 'open'),
+    (1, 'Designer UX/UI', 'Rejoignez notre équipe de design pour créer des expériences utilisateur exceptionnelles', 'Lyon', '2023-08-15', '2024-02-15', 4000.00, 'open');
+
+-- Données pour la table applications
+INSERT INTO applications (user_id, advert_id, status) VALUES
+    (1, 1, 'pending'),
+    (2, 1, 'accepted'),
+    (1, 2, 'rejected');
+
+-- Données pour la table chat_messages
+INSERT INTO chat_messages (sender_id, recipient_id, content) VALUES
+    (1, 3, 'Bonjour, je suis intéressé par le poste de développeur web'),
+    (3, 1, 'Merci pour votre intérêt, pouvez-vous nous en dire plus sur votre expérience ?'),
+    (2, 3, 'J''ai postulé pour le poste de développeur web, quand puis-je espérer une réponse ?');
+
+-- Données pour la table schedules
+INSERT INTO schedules (user_id, advert_id, start_time, end_time) VALUES
+    (2, 1, '2023-07-01 09:00:00', '2023-07-01 17:00:00'),
+    (2, 1, '2023-07-02 09:00:00', '2023-07-02 17:00:00'),
+    (2, 1, '2023-07-03 09:00:00', '2023-07-03 17:00:00');
+
+-- Données pour la table notifications
+INSERT INTO notifications (user_id, content) VALUES
+    (1, 'Votre candidature pour le poste de développeur web a été reçue'),
+    (2, 'Félicitations, votre candidature pour le poste de développeur web a été acceptée !'),
+    (1, 'Malheureusement, votre candidature pour le poste de designer UX/UI a été rejetée');
 ```
