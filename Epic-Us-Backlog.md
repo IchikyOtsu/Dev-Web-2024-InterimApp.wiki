@@ -11,11 +11,11 @@
 
 _[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
-* Administrateur : [Explication du métier]
+* Administrateur : Gèrer des comptes, modération, accès aux analyses.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateurs : Intérim, postule sur les recrutements.
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Entreprise: Poste des demandes pour un job et accepte des Intérim.
 
 # 2. EPICs
 
