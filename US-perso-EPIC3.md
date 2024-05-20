@@ -29,10 +29,6 @@ Critères d'Acceptation
 - L'acceptation de l'offre met à jour le statut de l'offre et notifie l'entreprise.
 - L'engagement est automatiquement intégré dans le planning de l'étudiant.
 
-Maquettes
----------
-
-[Ajouter les maquettes pertinentes ici]
 
 Découpe en US Bien Définie
 --------------------------
