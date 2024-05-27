@@ -40,7 +40,38 @@ INDIVIDUEL
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+### Erreurs rencontrées et changements apportés
+
+#### 1. API Utilisateurs
+
+**Erreurs rencontrées :**
+- Lors de la mise à jour d'un utilisateur (`PUT /api/users/:id`), une erreur 500 était retournée en raison d'une contrainte de non-nullité sur le champ `password_hash`.
+- Lors de la suppression d'un utilisateur (`DELETE /api/users/:id`), une erreur de contrainte de clé étrangère sur la table `user_info` empêchait la suppression.
+
+**Changements apportés :**
+- Ajout de la vérification et de la récupération du `password_hash` existant si non fourni lors de la mise à jour.
+- Suppression des enregistrements dépendants dans les tables liées avant de supprimer l'utilisateur pour respecter les contraintes de clé étrangère.
+
+---
+
+#### 2. API Enterprises
+
+**Erreurs rencontrées :**
+- Lors de la suppression d'une entreprise (`DELETE /api/enterprises/:id`), une réponse avec le code de statut 200 était retournée au lieu de 204, causant l'échec des tests.
+
+**Changements apportés :**
+- Modification de la route de suppression pour retourner le code de statut 204 (`No Content`) lorsqu'une entreprise est supprimée avec succès.
+
+---
+
+#### 3. API Applications
+
+**Erreurs rencontrées :**
+- Lors de la suppression d'une application (`DELETE /api/applications/:id`), une réponse avec le code de statut 200 était retournée au lieu de 204, causant l'échec des tests.
+
+**Changements apportés :**
+- Modification de la route de suppression pour retourner le code de statut 204 (`No Content`) lorsqu'une application est supprimée avec succès.
+
 
 
 ## 2.3 Tests end-to-end : Bilan 
