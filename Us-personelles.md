@@ -5,7 +5,7 @@
 ## Pierre-Louis
  [US4.5 - Consultation des Notifications](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-Perso-EPIC-4)
 ## Saifeddine
-[US Personnelle - Gestion des Annonces d'Offre d'Emploi](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-Saifeddine)
+[US5.1 Personnelle - Ajout et Gestion des Profils Utilisateurs par l'Administrateur](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-Saifeddine)
 ## Aloïs
 [US1.4 - Création d'un compte pour les candidats](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-perso-Epic2)
 ## Bruno
