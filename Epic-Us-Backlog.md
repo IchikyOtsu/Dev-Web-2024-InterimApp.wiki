@@ -351,20 +351,21 @@ Cet epic vise à mettre en place les outils nécessaires pour assurer une gestio
 
 ## User Stories de l'Epic 5 : Gestion Administrative des Utilisateurs
 
-### US5.1 - Validation des Profils Utilisateurs
+### US5.1 - Ajout et Gestion des Profils Utilisateurs
 * Code unique: US5.1
-* Description : En tant qu'administrateur, je souhaite pouvoir valider les profils des utilisateurs en attente, afin de garantir l'exactitude des informations fournies et d'assurer la qualité des profils utilisateurs sur la plateforme.
+* Description : En tant qu'administrateur, je souhaite pouvoir ajouter et gérer les profils des utilisateurs, y compris l'ajout de nouveaux utilisateurs en saisissant leur email, afin de garantir l'exactitude des informations fournies, d'assurer la qualité des profils utilisateurs sur la plateforme, et de faciliter l'accès pour les nouveaux utilisateurs.
 * Critères d'acceptation :
   * L'administrateur peut accéder à une liste de profils en attente de validation.
   * L'administrateur peut examiner les informations fournies par les utilisateurs.
-  * L'administrateur peut valider ou rejeter les profils.
-  * Les utilisateurs sont notifiés en cas de rejet avec les raisons appropriées.
+  * L'administrateur peut ajouter un nouvel utilisateur (client ou entreprise) en saisissant leur email.
+  * Lors de l'ajout d'un nouvel utilisateur, un email contenant le mot de passe pour se connecter est 
+    envoyé à l'utilisateur.
 ### US5.2 - Gestion des Comptes Utilisateurs
-* Code unique : US5.2
+* Code unique: US5.2
 * Description : En tant qu'administrateur, je souhaite pouvoir gérer les comptes des utilisateurs, y compris leur désactivation si nécessaire, afin de maintenir la sécurité et l'intégrité de la plateforme.
 * Critères d'acceptation :
   * L'administrateur peut accéder à une liste de tous les comptes utilisateurs.
-  * L'administrateur peut désactiver les comptes si nécessaire.
+  * L'administrateur peut modifier et supprimer les comptes utilisateurs existants.
   * Les utilisateurs désactivés ne peuvent plus accéder à la plateforme.
 ### US5.3 - Réponse aux Requêtes et Plaintes des Utilisateurs
 * Code unique : US5.3
