@@ -23,8 +23,8 @@ L'administrateur aura la capacité d'accéder à une liste de profils utilisateu
 Cette user story se concentre sur la fonctionnalité spécifique de création et de gestion des profils utilisateurs par l'administrateur, offrant une fonctionnalité cruciale pour maintenir l'exactitude des informations et faciliter l'accès pour les nouveaux utilisateurs.
 
 ## Références aux Autres US Liées:
-- US4.2 (Système de Modération des Annonces) : Cette fonctionnalité suit logiquement la gestion des annonces, fournissant un mécanisme pour examiner et approuver les nouvelles annonces avant leur publication.
-- US2.2 - Filtrage des Annonces d'Offre d'Emploi : Le filtrage des annonces d'offre d'emploi est une fonctionnalité essentielle qui complète la gestion des annonces, permettant aux utilisateurs de trouver rapidement les annonces pertinentes en fonction de leurs critères spécifiques.
+-US5.2 (Gestion des Comptes Utilisateurs) : Cette fonctionnalité est complémentaire à la gestion des profils, permettant à l'administrateur de gérer les comptes une fois qu'ils sont créés.
+-US5.4 (Suivi des Activités Utilisateurs) : Le suivi des activités des utilisateurs est essentiel pour surveiller les profils et identifier toute activité suspecte ou non autorisée.
 
 ## Critères d'Acceptation Clairs et Complets:
 - L'administrateur peut accéder à une liste complète des profils utilisateurs enregistrés sur la plateforme.
