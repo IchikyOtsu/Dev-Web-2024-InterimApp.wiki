@@ -13,7 +13,10 @@ Cette user story assure aux administrateurs un contrôle total sur les profils d
 L'administrateur aura la capacité d'accéder à une liste de profils utilisateurs existants, de consulter les informations fournies par ces utilisateurs et d'effectuer des actions telles que la création de nouveaux profils en saisissant leurs emails. Lors de la création d'un nouveau profil, un email contenant les instructions pour se connecter, ainsi que les identifiants nécessaires, sera automatiquement envoyé à l'utilisateur.
 
 ## Maquettes:
-![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/edaa9882-1cb6-407f-ac0f-b40bdbd0493d)
+
+![adminpage](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/d7fb21ce-b76f-4f47-aaa4-3434db7f0016)
+
+
 
 ## Découpe en US Bien Définie:
 Cette user story se concentre sur la fonctionnalité spécifique de création et de gestion des profils utilisateurs par l'administrateur, offrant une fonctionnalité cruciale pour maintenir l'exactitude des informations et faciliter l'accès pour les nouveaux utilisateurs.
