@@ -1,52 +1,51 @@
-# User Story Personnelle - Gestion des Annonces d'Offre d'Emploi (US2.1)
+# User Story Personnelle - Ajout et Gestion des Profils Utilisateurs par l'Administrateur (US5.1)
 
 ## Nom Correct:
-En tant que recruteur, je souhaite pouvoir gérer les annonces d'offre d'emploi afin de publier, mettre à jour et retirer les annonces en toute simplicité.
+En tant qu'administrateur de la plateforme, je souhaite pouvoir créer et gérer les profils des utilisateurs afin de garantir l'exactitude des informations fournies et de faciliter l'accès pour les nouveaux utilisateurs.
 
 ## Code Unique:
-US2.1
+US5.1
 
 ## Valeur pour le Client:
-Cette user story assure aux recruteurs une plateforme facile à utiliser pour gérer leurs annonces d'emploi, améliorant ainsi leur efficacité et leur productivité dans le processus de recrutement.
+Cette user story assure aux administrateurs un contrôle total sur les profils des utilisateurs, garantissant ainsi la qualité des informations et simplifiant le processus d'accès pour tous les utilisateurs de la plateforme.
 
 ## Description Textuelle Claire et Complète:
-Après avoir accédé à leur tableau de bord, les recruteurs peuvent ajouter de nouvelles annonces, modifier les annonces existantes et supprimer les annonces obsolètes. La fonctionnalité doit être intuitive et fournir des options de filtrage et de recherche pour une gestion efficace des annonces.
+L'administrateur aura la capacité d'accéder à une liste de profils utilisateurs existants, de consulter les informations fournies par ces utilisateurs et d'effectuer des actions telles que la création de nouveaux profils en saisissant leurs emails. Lors de la création d'un nouveau profil, un email contenant les instructions pour se connecter, ainsi que les identifiants nécessaires, sera automatiquement envoyé à l'utilisateur.
 
 ## Maquettes:
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/edaa9882-1cb6-407f-ac0f-b40bdbd0493d)
 
 ## Découpe en US Bien Définie:
-Cette user story se concentre sur la fonctionnalité spécifique de gestion des annonces, offrant une expérience utilisateur distincte et utile.
+Cette user story se concentre sur la fonctionnalité spécifique de création et de gestion des profils utilisateurs par l'administrateur, offrant une fonctionnalité cruciale pour maintenir l'exactitude des informations et faciliter l'accès pour les nouveaux utilisateurs.
 
 ## Références aux Autres US Liées:
 - US4.2 (Système de Modération des Annonces) : Cette fonctionnalité suit logiquement la gestion des annonces, fournissant un mécanisme pour examiner et approuver les nouvelles annonces avant leur publication.
 - US2.2 - Filtrage des Annonces d'Offre d'Emploi : Le filtrage des annonces d'offre d'emploi est une fonctionnalité essentielle qui complète la gestion des annonces, permettant aux utilisateurs de trouver rapidement les annonces pertinentes en fonction de leurs critères spécifiques.
 
 ## Critères d'Acceptation Clairs et Complets:
-- Les recruteurs peuvent ajouter, modifier et supprimer des annonces sans difficulté.
-- Les annonces sont présentées de manière claire et organisée dans le tableau de bord du recruteur.
-- Un mécanisme de sauvegarde automatique est disponible pour éviter toute perte de données en cas de dysfonctionnement du système.
+- L'administrateur peut accéder à une liste complète des profils utilisateurs enregistrés sur la plateforme.
+- Il peut examiner et vérifier les informations fournies par chaque utilisateur dans son profil.
+- L'administrateur peut créer de nouveaux profils utilisateur en saisissant leur adresse e-mail.
+- Après la création d'un nouveau profil, un email contenant les instructions de connexion est automatiquement envoyé à l'utilisateur.
 
 ## Découpe en Tâches Techniques:
 
 ### Backend - Création, Modification et Suppression d'Annonces :
-1. Développer une API RESTful avec Express.js permettant aux utilisateurs autorisés de créer, modifier et supprimer des annonces d'offre d'emploi.
-2. Gérer les requêtes HTTP POST, PUT et DELETE pour la création, la modification et la suppression des annonces.
-3. Assurer que les données des annonces sont correctement validées avant d'être enregistrées dans la base de données PostgreSQL.
-4. Créer une table adverts dans PostgreSQL pour stocker les offres d'emploi, avec les champs appropriés tels que id, title, description, company, location, salary, date_posted, etc.
+1. Mettre en place des endpoints API RESTful avec Node.js et Express.js pour permettre à l'administrateur de gérer les profils utilisateurs
+2. Développer des fonctionnalités permettant à l'administrateur d'accéder à la liste des profils utilisateurs et d'examiner les informations fournies.
+3. Implémenter un mécanisme de création de nouveaux profils utilisateurs avec validation des données et envoi automatique d'e-mails d'instructions de connexion.
 
 ### Frontend - Interface Utilisateur pour la Gestion des Annonces :
-1. Concevoir et développer une interface utilisateur conviviale avec SolidJS permettant aux entreprises et aux administrateurs de gérer les annonces d'offre d'emploi.
-2. Fournir des formulaires intuitifs pour la création et la modification des annonces, avec des champs correspondant aux données nécessaires à l'offre d'emploi.
-3. Inclure des options pour supprimer les annonces existantes avec une confirmation de l'utilisateur.
-4. Assurer que l'interface utilisateur communique efficacement avec le backend via des requêtes HTTP pour réaliser les opérations CRUD (Create, Read, Update, Delete).
+1. Concevoir et développer une interface utilisateur administrative conviviale avec  SolidJS pour permettre à l'administrateur de gérer les profils utilisateurs.
+2. Créer des vues claires pour afficher la liste des profils utilisateurs et les détails de chaque profil.
+3. Intégrer des fonctionnalités de création de nouveaux profils utilisateurs avec des formulaires guidant l'administrateur tout au long du processus.
 
 ### Intégration Backend-Frontend :
-1. Connexion du frontend au backend en utilisant les endpoints API définis.
+1. Connecter les composants frontend aux endpoints API pour permettre à l'administrateur d'interagir avec les fonctionnalités de gestion des profils.
 2. Test d'intégration pour s'assurer que les données sont correctement transmises entre le frontend et le backend.
 3. Gestion des erreurs de communication entre les deux parties pour assurer une expérience utilisateur fluide.
 4. Sécurisation des communications en utilisant des méthodes telles que HTTPS et la gestion des tokens d'authentification.
 
 ## Complexité/Durée Estimée:
-Estimation initiale de la durée : 5 jours.
-Cette estimation inclut le développement front-end et back-end, ainsi que des tests initiaux pour garantir le bon fonctionnement de la gestion des annonces.
+Estimation initiale de la durée : 8 jours.
+Cette estimation inclut le développement frontend et backend, ainsi que des tests approfondis pour garantir la fiabilité et la sécurité de la gestion des profils utilisateurs par l'administrateur.
