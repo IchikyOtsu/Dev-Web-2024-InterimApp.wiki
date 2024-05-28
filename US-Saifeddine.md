@@ -15,6 +15,7 @@ L'administrateur aura la capacité d'accéder à une liste de profils utilisateu
 ## Maquettes:
 
 ![adminpage](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/d7fb21ce-b76f-4f47-aaa4-3434db7f0016)
+![nouvel util](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/d0d08ae7-ad31-44b8-94cd-5660508288a3)
 
 
 
