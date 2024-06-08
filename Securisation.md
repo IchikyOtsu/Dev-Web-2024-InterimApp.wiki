@@ -68,6 +68,19 @@ Si l'application utilise une requête SQL qui ajoute cette entrée à la fin de 
 
 l'injection complètera la commande et tentera de récupérer l’ensemble des donnés grâce à l’UNION
 
+### Cross-Site Scripting – XSS – Reflected
+
+Les données fournies par un utilisateur (ex. un paramètre dans une URL) sont utilisées immédiatement par les scripts web de la page sans validation ni échappements adéquats. Exemple : **Un attaquant envoie un lien** à une victime via un email qui contient le terme de recherche permettant l’attaque.
+
+### Cross-Site Scripting – XSS – Stored
+
+Les données malveillantes sont enregistrées sur le serveur et plus tard affichées aux utilisateurs dans les pages web. Exemple : Un attaquant **poste un commentaire** contenant un **script** malveillant.
+
+### Cross-Site Scripting – XSS – DOM-based
+
+Les données non sécurisées d'une source (DOM) sont utilisées dans une opération sensible à l'intérieur du navigateur de l'utilisateur. Exemple : L'application utilise une partie de l'URL directement dans son DOM sans la nettoyer.
+
+
 ## 1.3 Contre-mesures
 
 ### Mesure contre les injections SQL : 
@@ -79,6 +92,17 @@ Côté Backend :
 Côté frontend : 
 - N'a pas un impact direct sur les injections SQL.
 - Mais il faut toujours prévenir les erreurs de saisies en validant celles-ci.
+
+### Mesure contre le Cross-Site Scripting
+- Reflected XSS : Valider et échapper toutes les entrées utilisateur qui sont reflétées par le serveur sur la page web.
+
+- Stored XSS : Sanitiser et échapper toutes les entrées avant de les stocker et aussi lors de leur affichage sur les pages web.
+
+- DOM-based XSS : Utiliser des méthodes sécurisées pour manipuler la DOM et éviter d'injecter directement des entrées non « sanitisées » dans la DOM.
+
+**Sanitiser** une entrée consiste à nettoyer les données fournies par l'utilisateur pour éliminer ou neutraliser les éléments potentiellement dangereux.
+
+Nous utilisons également **HttpOnly **qui prévient ce genre d'attaque.
 
 ## 1.4 Suivi de la sécurisation
 
