@@ -30,8 +30,7 @@ ASPECTS LEGAUX
 
 ## 1.2 Risques
 
-### Code 
-#### Injections SQL basique : 
+### Injections SQL basique : 
 Un attaquant tente de manipuler/d'accéder à des données non autorisées en injectant des commandes SQL via les entrées utilisateur.
 
 Cette injection tente d'accéder à d'autres données que celle prévue initialement.
@@ -44,8 +43,7 @@ Si l'application utilise une requête SQL qui ajoute cette entrée à la fin de 
 
 l'injection complètera la commande et ajoutera une nouvelle requête.
 
-
-#### Injections SQL - Bypass de l’authentification
+### Injections SQL - Bypass de l’authentification
 Cette injection tente de se connecter sans mot de passe valide.
 
 Entrée utilisateur (String) -> " `‘ OR ‘1’=‘1` "
@@ -57,7 +55,7 @@ Requête SQL (String) ->
 
 l'injection complètera la commande et tentera de se connecter sans mot de passe
 
-#### Injections SQL – Extraction de données via UNION
+### Injections SQL – Extraction de données via UNION
 
 Cette injection tente d’**extraire des données de manière masquée**
 
@@ -72,7 +70,15 @@ l'injection complètera la commande et tentera de récupérer l’ensemble des d
 
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+### Mesure contre les injections SQL : 
+Côté Backend : 
+- On utilise des requêtes paramétrées (Exemple avec PostgreSQL)
+
+![IMG - 20240507-9](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/e5064039-45a3-41bb-a4f9-30898ce4d90f)
+
+Côté frontend
+- N'a pas un impact direct sur les injections SQL.
+- Mais il faut toujours prévenir les erreurs de saisies en validant celles-ci.
 
 ## 1.4 Suivi de la sécurisation
 
