@@ -74,9 +74,9 @@ l'injection complètera la commande et tentera de récupérer l’ensemble des d
 Côté Backend : 
 - On utilise des requêtes paramétrées (Exemple avec PostgreSQL)
 
-![IMG - 20240507-9](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/e5064039-45a3-41bb-a4f9-30898ce4d90f)
+![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/cbbe506b-be13-4d66-93a2-7bd2d41209a7)
 
-Côté frontend
+Côté frontend : 
 - N'a pas un impact direct sur les injections SQL.
 - Mais il faut toujours prévenir les erreurs de saisies en validant celles-ci.
 
