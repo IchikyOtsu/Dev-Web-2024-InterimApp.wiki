@@ -1,23 +1,3 @@
-# Résumé coaching 8
-```diff
-PAR GROUPE
-+ Le groupe présente bien, sur le wiki, la stratégie de testing mise en place : Quels tests (unitaire, intégration, API, end2end, …) et pourquoi?  
-+ Tous les étudiants comprennent les différences entre les types de tests utilisés
-
-+ Les étudiants ont mis en place au moins des tests unitaires
-+ Les étudiants indiquent s'ils ont mis d'autres types de tests en place : tests d'intégration, d'API, End2End et montre des exempes
-+ Sur le wiki, le groupe présente le choix de l'outil pour chaque type de tests
-+ Le groupe indique ce qu'ils ont utilisé comme DB pour leurs tests (autre que production?)
-
-```
-
-```diff
-INDIVIDUEL
-+ Chaque étudiant a mis des tests unitaires en oeuvre pour son US personnelle (ou une autre au besoin, en concertation avec le coach).   
-+ Chaque étudiant a écrit sur le wiki un bilan des tests qu'il a réalisés, sur base d'un rapport de testing et de son interprétation, avec le code coverage.
-+ Chaque étudiant a réfléchi aux valeurs d'input à utiliser pour les tests, et présente cette analyse dans la page "Tests" du wiki, notamment en fournissant un tableau valeurs d'input/résultat attendu
-+ Les tests sont intéressants, couvrent bien l'US et passent.  L'étudiant est capable de les expliquer. 
-```
 
 # 1. Présentation globale des tests
 
@@ -39,6 +19,8 @@ INDIVIDUEL
 ]
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
+
+[Branche Test API](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/tree/TESTAPI)
 
 ### Outils Utilisés
 
@@ -102,7 +84,7 @@ L'intégration des tests d'API et d'intégration a permis de découvrir et de co
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+
 
 # 3. Rapport de test et interprétation
 
@@ -110,13 +92,21 @@ L'intégration des tests d'API et d'intégration a permis de découvrir et de co
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Delcroix Brice
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+Comme outils, j'ai utilisé deux dépendances de tests, une en rapport avec JS et une autre plus spécifiquement pour notre technologie de frontend, Solid JS.
+![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/5a0fb991-0b08-40b5-b5b7-6a329d7e5ac1)
 
-_[Lien vers le code de test produit par l'étudiant]_
+Il a fallu mettre en place une configuration pour adapter les tests à TypeScript, ce qui nécessite une sorte de "traduction" pour être certain que les tests fonctionnent réellement.
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+J'ai rédigé un fichier de tests pour le frontend de mon user story, les routes étant testées par le test API. Le fichier est accessible ici : [lien](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/blob/TestUnitaireU3.1/frontend/__test__/PlanningPage.test.tsx).
+
+Le testing n'est pas fonctionnel ; j'ai des erreurs avec notre module de CSS pour le style de la page. J'ai beau essayer de trouver une configuration qui traduirait correctement ces lignes de code pour le module de test, cela n'a rien donné. J'ai recommencé plusieurs fois la branche.
+
+![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/d9209515-fd1c-4141-b952-fbb7556b31a1)
+
+Il y a plus d'explication sur la situation actuelle du groupe sur le testing dans le bilan des test à la fin de cette page.
+
 
 ## 4.2 Etudiant 2
 
