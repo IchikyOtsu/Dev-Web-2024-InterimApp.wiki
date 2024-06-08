@@ -30,12 +30,45 @@ ASPECTS LEGAUX
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+### Code 
+#### Injections SQL basique : 
+Un attaquant tente de manipuler/d'accéder à des données non autorisées en injectant des commandes SQL via les entrées utilisateur.
 
-Classez ces menaces en fonction du risque.]
+Cette injection tente d'accéder à d'autres données que celle prévue initialement.
+
+**Entrée utilisateur (String)**  -> "` SELECT * FROM users; --`"
+
+Si l'application utilise une requête SQL qui ajoute cette entrée à la fin de celle-ci,
+
+**Requête SQL (String)** -> " `SELECT * FROM table WHERE field = ‘ + user_input + ‘` "
+
+l'injection complètera la commande et ajoutera une nouvelle requête.
+
+
+#### Injections SQL - Bypass de l’authentification
+Cette injection tente de se connecter sans mot de passe valide.
+
+Entrée utilisateur (String) -> " `‘ OR ‘1’=‘1` "
+
+Si l'application utilise une requête SQL qui ajoute cette entrée à la fin de celle-ci (password)
+
+Requête SQL (String) ->
+`" SELECT * FROM users WHERE username = ‘" + username + "‘ AND password = ‘« + password + "' "`
+
+l'injection complètera la commande et tentera de se connecter sans mot de passe
+
+#### Injections SQL – Extraction de données via UNION
+
+Cette injection tente d’**extraire des données de manière masquée**
+
+**Entrée utilisateur (String)** -> `" ‘ UNION SELECT username, password FROM users -- "`
+
+Si l'application utilise une requête SQL qui ajoute cette entrée à la fin de celle-ci (password)
+
+**Requête SQL (String)** ->
+`" SELECT * FROM users WHERE username = ‘" + username + "‘ AND password = ‘« + password + "' "`
+
+l'injection complètera la commande et tentera de récupérer l’ensemble des donnés grâce à l’UNION
 
 ## 1.3 Contre-mesures
 
