@@ -105,7 +105,7 @@ Le testing n'est pas fonctionnel ; j'ai des erreurs avec notre module de CSS pou
 
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/66952647/d9209515-fd1c-4141-b952-fbb7556b31a1)
 
-Il y a plus d'explication sur la situation actuelle du groupe sur le testing dans le bilan des test à la fin de cette page.
+Il y a plus d'explication sur la situation actuelle du groupe sur rapport de test et bilan en haut de la page.
 
 
 ## 4.2 Etudiant 2
