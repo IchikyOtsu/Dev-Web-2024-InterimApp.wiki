@@ -26,7 +26,7 @@ J'ai pris en charge l'ensemble du processus dè la création du composant 'adver
 
 # 3. Bilan de la Collaboration
 
-Le travail d'équipe et la collaboration ont été généralement bons, avec des réunions efficaces et une bonne ambiance de groupe. Cependant, des améliorations sont nécessaires en ce qui concerne la communication à distance et la gestion des tâches.
+Le travail d'équipe et la collaboration ont été généralement bons, avec des réunions efficaces et une bonne ambiance de groupe. Cependant, des améliorations sont nécessaires en ce qui concerne la communication à distance et la gestion des tâches sans oublier une petite négligence par moment de certaines échéances décidées.
 
 ## Bilan de l'organisation du groupe
 
