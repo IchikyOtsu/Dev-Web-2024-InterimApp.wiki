@@ -191,7 +191,7 @@ Par faute de temps nous n'avons pas pu continuer à chercher des solutions pour 
 ## 4.3 MOSRATI Saifeddine 
 
 Lors de l'implémentation des tests unitaires pour notre projet frontend utilisant SolidJS, plusieurs défis ont émergé. Initialement, j'ai opté pour Jest avec la bibliothèque solid-testing-library pour nos tests, une solution qui semblait compatible avec SolidJS d'après le site officiel. Cependant, une erreur persistante est survenue, signalant que le module @testing-library/jest-dom/extend-expect était introuvable, malgré son installation correcte. Pour résoudre cette problématique, j'ai ajouté une configuration dans le fichier jest.config.cjs, y incluant les modules nécessaires et paramétrant l'environnement de test. Malgré ces ajustements, l'erreur persistait
-![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/85a02b27-a83a-4dd2-82e4-2167292e892f)
+![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/6a3da411-c6a9-4774-9ee6-ee993a76ca3c)
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/107991be-a379-437c-b153-57f8eac9229b)
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/d93bae0c-abd6-4e83-bae7-37cdb87c9f14)
 j'ai envisagé une alternative, Vitest, mais Bruno m'a informé qu'il n'était pas bien adapté à notre projet SolidJS. Bruno a également rencontré des problèmes similaires avec Babel.js, le transpileur utilisé avec Jest
