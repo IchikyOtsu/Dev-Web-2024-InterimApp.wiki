@@ -199,5 +199,13 @@ j'ai envisagé une alternative, Vitest, mais Bruno m'a informé qu'il n'était p
 J'ai rédigé un fichier de tests pour le frontend de mon US , les routes étant testées par le test API. Le fichier est accessible ici : [lien](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/blob/test/frontend/src/Components/AddUser/index.test.jsx)
 
 
-## 4.4 Etudiant 4
+## 4.4 Charlier Aloïs
+
+Lors de l'implémentation des tests unitaires pour notre projet frontend utilisant SolidJS, nous avons rencontré plusieurs problèmes majeurs qui ont considérablement entravé notre progression. Initialement, nous avons choisi Jest, une solution réputée pour être compatible avec SolidJS. Cependant, dès les premiers essais, des erreurs persistantes sont apparues, malgré de multiples modifications et tentatives de résolution. Nous avons ajusté le fichier de configuration jest.config.cjs à plusieurs reprises pour inclure les modules nécessaires et paramétrer correctement l'environnement de test, mais ces efforts n'ont pas suffi à éliminer les problèmes.
+
+Face à ces difficultés, nous avons cherché une alternative et avons décidé d'adopter Vitest, qui semblait mieux s'intégrer à notre configuration existante utilisant Vite. Cette transition, bien que prometteuse, n'a pas résolu tous nos problèmes. L'un des principaux obstacles rencontrés était la gestion des dépendances d'état dans les tests. Les librairies de tests disponibles ne pouvaient pas gérer efficacement les objets ayant des dépendances d'état, ce qui compliquait grandement le mock des valeurs d'état nécessaires pour nos tests unitaires. Cette limitation a rendu particulièrement difficile la validation des comportements dynamiques de nos composants.
+
+En outre, nous avons également rencontré des difficultés liées à l'intégration des modules CSS pour le style de nos pages. Les configurations essayées pour traduire correctement ces lignes de code en environnement de test se sont révélées infructueuses. Nous avons passé un temps considérable à réécrire et ajuster notre configuration sans succès. Ce problème, combiné aux difficultés liées aux dépendances d'état, a sérieusement compromis notre capacité à mettre en place des tests unitaires fiables et efficaces.
+
+En résumé, malgré de nombreuses tentatives et ajustements, nous avons été confrontés à des obstacles techniques significatifs liés aux outils de test et à la configuration de notre projet. Ces difficultés ont sérieusement entravé la progression des tests unitaires. Par manque de temps, nous n'avons pas pu explorer toutes les solutions potentielles pour surmonter ces défis. La complexité de la gestion des dépendances d'état et des modules CSS, ainsi que les limitations des outils de test, ont rendu cette tâche particulièrement ardue.
 
