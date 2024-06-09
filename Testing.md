@@ -101,7 +101,36 @@ L'intégration des tests d'API et d'intégration a permis de découvrir et de co
 
 ## 2.3 Tests end-to-end : Bilan 
 
+Environnement de Test
 
+    URL de base : /login
+    Navigateur : Cypress Test Runner
+
+Scénarios de Test
+
+    Chargement de la page de connexion
+        Description : Vérifier que la page de connexion se charge correctement.
+        Étapes :
+            Visiter la page /login.
+            Vérifier la présence du texte "Connexion".
+        Résultat Attendu : La page de connexion doit contenir le texte "Connexion", confirmant ainsi que les éléments de la page sont chargés comme prévu.
+
+    Connexion et redirection vers la page des annonces
+        Description : Tester la capacité de l'utilisateur à se connecter et à être redirigé vers la page des annonces.
+        Étapes :
+            Saisir l'email b.delcroix@students.ephec.be et le mot de passe 8u27eackw1.
+            Cliquer sur le bouton "Se connecter".
+            Vérifier que l'URL contient /adverts.
+            Vérifier la présence de l'élément h1 avec le texte "Adverts".
+        Résultat Attendu : Après la connexion, l'utilisateur doit être redirigé vers /adverts et le titre "Adverts" doit être visible.
+
+    Affichage des annonces sur la page des annonces
+        Description : Confirmer que les annonces sont affichées correctement sur la page des annonces.
+        Étapes :
+            Visiter directement /adverts.
+            Vérifier la présence de l'élément h1 avec le texte "Adverts".
+            Vérifier que les cartes des annonces (.adv-card) sont présentes et en nombre supérieur à 0.
+        Résultat Attendu : La page doit afficher plusieurs cartes d'annonces, indiquant que les données sont correctement récupérées et affichées.
 
 # 3. Rapport de test et interprétation
 
