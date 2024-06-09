@@ -14,7 +14,8 @@ L'un des principaux points forts du projet réside dans sa capacité à intégre
 ## Delcroix Brice
 J'ai pris en charge la gestion de la base de données, la base du développement de l'API ainsi que sa documentation. De plus, j'ai implémenté la fonctionnalité qui permet d'afficher dans le planning les offres d'emploi acceptées par les utilisateurs, conformément à mon User Story. J'ai travaillé sur le système de role, la navigation (routage). J'ai participé en tant que dévellopeur secondaire dans d'autres US.
 
-## Etudiant 2
+## MOSRATI Saifeddine
+J'ai pris en charge l'ensemble du processus dè la création du composant 'advert', suivi de la mise en place du système d'ajout de nouveaux utilisateurs et du système d'envoi d'e-mails automatiques avec des mots de passe générés automatiquement pour les nouveaux utilisateurs. J'ai également mis en place la liste des utilisateurs avec leurs informations avec , ainsi que d'autres fonctionnalités telles que la suppression des utilisateurs par l'administrateur
 
 ## Etudiant 3
 
