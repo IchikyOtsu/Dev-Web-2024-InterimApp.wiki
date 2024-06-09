@@ -12,7 +12,7 @@ Nous n'avons pas atteint l'intégralité des fonctionnalités prévues pour notr
 L'un des principaux points forts du projet réside dans sa capacité à intégrer de nouvelles technologies et outils de développement, ce qui a enrichi notre compréhension et notre compétence dans le maniement de ces technologies modernes. L'application bénéficie d'une bonne base en termes de conception et d'architecture, ce qui facilitera les extensions et améliorations futures.
 
 ## Delcroix Brice
-Brice a activement participé à la création et à l'implémentation de l'API, ce qui a été crucial pour le développement du backend. Son engagement dans la sécurisation des routes et l'amélioration des performances de la base de données a été fondamental pour maintenir la fiabilité de l'application. Brice a également été instrumental dans la gestion de la documentation et l'exécution des tests E2E, assurant ainsi la qualité du code et sa durabilité.
+
 
 ## Etudiant 2
 
