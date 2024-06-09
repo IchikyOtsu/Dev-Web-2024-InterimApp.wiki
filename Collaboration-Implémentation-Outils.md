@@ -70,8 +70,9 @@ Malgré ces différentes dynamiques, l'ambiance générale du groupe est demeur�
 
 
 ## 3.1 Gestionnaire de tâches
-
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+
+Pour l'outil de gestion des tâches nous avons décidé d'utiliser GitHub Project nous permettant de centraliser presque tout le projet sur l'outil GitHub afin de ne pas se perdre avec plusieurs applications différentes.
 
 ## 3.2 Gestionnaire de temps
 Nous avions commencé à utiliser Clockify pour enregistrer le temps de travail de chacun mais malheureusement par faute de non habitude de chaque membre du groupe il n'y a pas eu assez d'enregistrement que pour pouvoir faire des statistiques et avoir un résultat claire et fiable que pour présenter le temps passé. 
