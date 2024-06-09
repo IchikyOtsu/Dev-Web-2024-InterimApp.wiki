@@ -20,7 +20,8 @@ J'ai pris en charge la gestion de la base de données, la base du développement
 ## MOSRATI Saifeddine
 J'ai pris en charge l'ensemble du processus dè la création du composant 'advert', suivi de la mise en place du système d'ajout de nouveaux utilisateurs et du système d'envoi d'e-mails automatiques avec des mots de passe générés automatiquement pour les nouveaux utilisateurs. J'ai également mis en place la liste des utilisateurs avec leurs informations avec Louis , ainsi que d'autres fonctionnalités telles que la suppression des utilisateurs par l'administrateur
 
-## Etudiant 3
+## Detilleux Bruno
+J'ai contribué à la création des composants Adverts (les petites cartes d'annonces s'affichant sur la page d'accueil des entreprises). J'ai également mis en place une première ébauche de la forme de la page contenant les Adverts qui s'afficheraient. J'ai fais la mise en place de la communication entre les composants Advert et le Backend afin que les données puissent être modifiées dans la base de données (tous ça avec l'aide de Brice afin de ne pas casser les routes déjà existante). J'ai également aidé Aloïs pour l'élaboration des premiers prototype de la barre de navigation du site. PL s'est chargé de m'aider à passer tout mon code existant fonctionnant avec du css de base à un code fonctionnant avec les composant css de la librairie Jundao Design. 
 
 ## Etudiant 4
 
