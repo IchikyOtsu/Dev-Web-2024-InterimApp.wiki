@@ -3,19 +3,16 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Nous n'avons pas atteint l'intégralité des fonctionnalités prévues pour notre MVP, ce qui signifie que l'application, bien que fonctionnelle, ne remplit pas encore tous les critères pour être utilisée dans un environnement de production. Les échéances ont été globalement respectées, mais l'avancement du projet n'a pas dépassé le cadre strict des délais fixés. L'application est cependant déployée et opérationnelle pour des tests et démonstrations limitées.
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
-
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
 
 # 2. Points forts du projet
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
-
 ## Global 
+L'un des principaux points forts du projet réside dans sa capacité à intégrer de nouvelles technologies et outils de développement, ce qui a enrichi notre compréhension et notre compétence dans le maniement de ces technologies modernes. L'application bénéficie d'une bonne base en termes de conception et d'architecture, ce qui facilitera les extensions et améliorations futures.
 
-## Etudiant 1
+## Delcroix Brice
+Brice a activement participé à la création et à l'implémentation de l'API, ce qui a été crucial pour le développement du backend. Son engagement dans la sécurisation des routes et l'amélioration des performances de la base de données a été fondamental pour maintenir la fiabilité de l'application. Brice a également été instrumental dans la gestion de la documentation et l'exécution des tests E2E, assurant ainsi la qualité du code et sa durabilité.
 
 ## Etudiant 2
 
@@ -25,17 +22,21 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 # 3. Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+Le travail d'équipe et la collaboration ont été généralement bons, avec des réunions efficaces et une bonne ambiance de groupe. Cependant, des améliorations sont nécessaires en ce qui concerne la communication à distance et la gestion des tâches.
 
 ## Bilan de l'organisation du groupe
 
+L'organisation du groupe a été fonctionnelle mais perfectible. Les réunions hebdomadaires ont été un point fort, permettant de résoudre des problèmes en temps réel et de maintenir l'engagement de chaque membre.
+
 ## Bilan de l'utilisation de Git
+Git a été utilisé efficacement pour le suivi des modifications et la collaboration, l'utilisation personnelle à chaque membre était parfois différente.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
+Le tableau Kanban sur GitHub a été sous-utilisé, ce qui a parfois conduit à des confusions sur l'état d'avancement des tâches. Une utilisation plus systématique et rigoureuse du tableau est recommandée pour les projets futurs.
 
 ## Temps consacré au projet 
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
+Clockify ayant été abandonné en début de projet car non utilisé par tout le monde les heures sont approximative. Impossible de savoir le temps exact passé à travailler.
 
 | Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
@@ -50,9 +51,8 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 | ...           |            |            |            |            |
 | **Total**     |   **xxxh** |**xxxh**    |            |            |
 
-_[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
+L'investissement en temps a été inégal parmi les membres, avec certains étudiants contribuant significativement plus que d'autres. Bien que le travail ait été globalement équilibré, certains déséquilibres dans la répartition des tâches techniques et administratives ont été observés. Une meilleure planification et attribution des tâches pourrait aider à équilibrer l'effort entre les membres pour les futurs projets.
 
 
 # Bilans individuels
-
-_[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
+Voir formulaire individuel.
