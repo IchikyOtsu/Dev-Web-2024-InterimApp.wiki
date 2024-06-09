@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 [Delcroix Brice] | [[IchikyOtsu](https://github.com/IchikyOtsu)] | [Lien US](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-perso-EPIC3) | [Lien US](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/blob/develop/frontend/src/pages/Planning/index.tsx)
 [Charlier Aloïs] | [[Alocrl](https://github.com/Alocrl)] | [Lien US] | [Lien US] 
 [Detilleux Bruno] | [[Makker5000](https://github.com/Makker5000)] | [Lien US] | [Lien US] 
-[Lefèvre Pierre-Louis] | [[Kirato77](https://github.com/Kirato77)] | [Lien US] | [Lien US] 
+[Lefèvre Pierre-Louis] | [[Kirato77](https://github.com/Kirato77)] | [Lien US](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/wiki/US-Perso-EPIC-4) | [Lien US] 
 [MOSRATI Saifeddine] | [[sayf20](h)] | [Lien US] | [Lien US] 
 
 ## Description du projet
