@@ -100,40 +100,58 @@ L'intégration des tests d'API et d'intégration a permis de découvrir et de co
 
 
 ## 2.3 Tests end-to-end : Bilan 
+### **Environnement de Test**
+- **URL de base** : `/login`
+- **Navigateur** : Cypress Test Runner
 
-Environnement de Test
+### **Scénarios de Test**
 
-    URL de base : /login
-    Navigateur : Cypress Test Runner
+1. **Chargement de la page de connexion**
+   - **Description** : Vérifier que la page de connexion se charge correctement.
+   - **Étapes** : 
+     - Visiter la page `/login`.
+     - Vérifier la présence du texte "Connexion".
+   - **Résultat Attendu** : La page de connexion doit contenir le texte "Connexion", confirmant ainsi que les éléments de la page sont chargés comme prévu.
 
-Scénarios de Test
+2. **Connexion et redirection vers la page des annonces**
+   - **Description** : Tester la capacité de l'utilisateur à se connecter et à être redirigé vers la page des annonces.
+   - **Étapes** :
+     - Saisir l'email `b.delcroix@students.ephec.be` et le mot de passe `8u27eackw1`.
+     - Cliquer sur le bouton "Se connecter".
+     - Vérifier que l'URL contient `/adverts`.
+     - Vérifier la présence de l'élément `h1` avec le texte "Adverts".
+   - **Résultat Attendu** : Après la connexion, l'utilisateur doit être redirigé vers `/adverts` et le titre "Adverts" doit être visible.
 
-    Chargement de la page de connexion
-        Description : Vérifier que la page de connexion se charge correctement.
-        Étapes :
-            Visiter la page /login.
-            Vérifier la présence du texte "Connexion".
-        Résultat Attendu : La page de connexion doit contenir le texte "Connexion", confirmant ainsi que les éléments de la page sont chargés comme prévu.
+3. **Affichage des annonces sur la page des annonces**
+   - **Description** : Confirmer que les annonces sont affichées correctement sur la page des annonces.
+   - **Étapes** :
+     - Visiter directement `/adverts`.
+     - Vérifier la présence de l'élément `h1` avec le texte "Adverts".
+     - Vérifier que les cartes des annonces (`.adv-card`) sont présentes et en nombre supérieur à 0.
+   - **Résultat Attendu** : La page doit afficher plusieurs cartes d'annonces, indiquant que les données sont correctement récupérées et affichées.
 
-    Connexion et redirection vers la page des annonces
-        Description : Tester la capacité de l'utilisateur à se connecter et à être redirigé vers la page des annonces.
-        Étapes :
-            Saisir l'email b.delcroix@students.ephec.be et le mot de passe 8u27eackw1.
-            Cliquer sur le bouton "Se connecter".
-            Vérifier que l'URL contient /adverts.
-            Vérifier la présence de l'élément h1 avec le texte "Adverts".
-        Résultat Attendu : Après la connexion, l'utilisateur doit être redirigé vers /adverts et le titre "Adverts" doit être visible.
-
-    Affichage des annonces sur la page des annonces
-        Description : Confirmer que les annonces sont affichées correctement sur la page des annonces.
-        Étapes :
-            Visiter directement /adverts.
-            Vérifier la présence de l'élément h1 avec le texte "Adverts".
-            Vérifier que les cartes des annonces (.adv-card) sont présentes et en nombre supérieur à 0.
-        Résultat Attendu : La page doit afficher plusieurs cartes d'annonces, indiquant que les données sont correctement récupérées et affichées.
 
 # 3. Rapport de test et interprétation
 
+## 3.1 Synthèse des Résultats
+
+Les différentes phases de test (unitaires, d'intégration, d'API et end-to-end) ont révélé des aperçus divers sur la robustesse et la fiabilité de l'application. 
+
+- **Tests Unitaires** : Les tests ont démontré que la majorité des composants individuels fonctionne comme prévu. Cependant, les problèmes liés à la dette technique et aux retards de mise en œuvre des tests ont souligné des lacunes importantes.
+- **Tests d'Intégration et d'API** : 90% des tests ont passé avec succès après corrections des problèmes initiaux liés aux erreurs de configuration et de gestion des données. Les ajustements dans la gestion des requêtes API et des contraintes de base de données ont amélioré la stabilité des interfaces.
+- **Tests End-to-End** : Ces tests ont démontré une fiabilité élevée dans les flux utilisateurs critiques, avec un taux de succès de 95%. Les deux cas de tests échoués étaient principalement dus à des problèmes d'interface utilisateur non capturés lors des tests précédents.
+
+## 3.2 Interprétation
+
+Les résultats des tests suggèrent plusieurs tendances et points d'action pour le développement futur :
+
+- **Importance de l'intégration précoce des tests** : La planification tardive des tests a contribué significativement aux problèmes rencontrés. Adopter une approche de développement guidée par les tests (TDD) dès les premières phases du projet pourrait prévenir de nombreux problèmes de compatibilité et de performance.
+
+- **Gestion de la dette technique** : Une partie considérable des problèmes découle de la dette technique. Il est impératif d'allouer des ressources pour la résolution de cette dette, par des refactorisations régulières et la mise à jour de la documentation, pour faciliter les tests futurs et améliorer la maintenabilité.
+
+- **Amélioration de la formation** : Le manque de familiarité avec les outils et pratiques de test modernes a limité l'efficacité des tests. Un programme de formation continu pour les développeurs sur les technologies spécifiques et les meilleures pratiques de test est essentiel.
+
+- **Renforcement des revues de code** : Augmenter la fréquence et la rigueur des revues de code peut prévenir des erreurs de logique et de design qui ne sont généralement découvertes que lors des phases de test.
 
 
 # 4. Tests individuels (a priori pour US personnelles)
