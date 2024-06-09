@@ -194,7 +194,10 @@ Lors de l'implémentation des tests unitaires pour notre projet frontend utilisa
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/6a3da411-c6a9-4774-9ee6-ee993a76ca3c)
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/107991be-a379-437c-b153-57f8eac9229b)
 ![image](https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/121811120/d93bae0c-abd6-4e83-bae7-37cdb87c9f14)
+
 j'ai envisagé une alternative, Vitest, mais Bruno m'a informé qu'il n'était pas bien adapté à notre projet SolidJS. Bruno a également rencontré des problèmes similaires avec Babel.js, le transpileur utilisé avec Jest
+J'ai rédigé un fichier de tests pour le frontend de mon user story, les routes étant testées par le test API. Le fichier est accessible ici : [lien](frontend/src/Components/AddUser/index.test.jsx).
+
 
 ## 4.4 Etudiant 4
 
