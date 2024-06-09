@@ -1,7 +1,7 @@
-# US1.4 - Création d'un compte pour les candidats
+# US1.4 - Modification des données pour les candidats
 
 ## Nom Correct
-"En tant que candidat, je souhaite pouvoir créer mon compte avec mes données personnelles afin que les entreprises puissent me choisir en fonction de mes compétences."
+"En tant que candidat, je souhaite pouvoir insérer/modifier mes données personnelles afin que les entreprises puissent me choisir en fonction de mes compétences."
 
 ## Code Unique
 US1.4
@@ -24,7 +24,7 @@ Cette US se concentre uniquement sur la création de profils des candidats, un a
 - **US1.5 (Gestion de Compte):** Suit logiquement la création car un CV et les informations personneles peuvent changer au cours du temps.
 
 ## Critères d'Acceptation Clairs et Complets
-1. Le candidat sait créer son compte sur la plateforme et s'y connecter.
+1. Le candidat sait modifier ses information personnelles et elle s'enregidtres.
 2. Le candidats sait insérer plusieurs documents dans le formulaire.
 3. En cas d'erreur ou d'un champs vide, le formulaire ne se complète pas et l'indique au candidat.
 
