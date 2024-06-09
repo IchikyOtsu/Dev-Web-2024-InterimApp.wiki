@@ -74,17 +74,20 @@ Malgré ces différentes dynamiques, l'ambiance générale du groupe est demeur�
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
 ## 3.2 Gestionnaire de temps
+Nous avions commencé à utiliser Clockify pour enregistrer le temps de travail de chacun mais malheureusement par faute de non habitude de chaque membre du groupe il n'y a pas eu assez d'enregistrement que pour pouvoir faire des statistiques et avoir un résultat claire et fiable que pour présenter le temps passé. 
 
 ## 3.3 Outils de communication et de partage
+Nous avons utilisé quasi exclusivement Discord comme moyen de communication (appels, messages, partages de fichiers et de liens).
 
 ## 3.4 Outils de développement
-
 _[IDE, extensions, test, etc...]_
 
-## 3.5 Autres outils
+Nous avons tous utilisé au début Visual Studio Code pour programmer et ensuite nous avons migré vers Fleet car cette IDE à une extension de "linting" bien plus poussé et correspondant parfaitement à nos besoins. De plus cette IDE est plus complet et intuitif mais à la fois plus simple nous permettant de rester concentré sur nos tâches sans nous faire perdre de temps à chercher des fonctionnalités utile à notre projet.
 
+## 3.5 Autres outils
 _[Quels autres outils ont été utilisés?  Pourquoi?]_
 
+Nous n'avons pas vraiment utilisé d'autres outils autre que ceux déjà cité précédemment car on ne voulait pas s'encombrer avec plus d'outils à apprendre à utiliser pour éviter de nuire à notre productivité.
 
 # 4. Qualité du code
 
