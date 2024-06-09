@@ -18,8 +18,10 @@ Une application web conçue pour une agence d'intérim vise à améliorer la man
 ## Technologies choisies
 
 ### Backend
+Express JS / PostgreSQL
 
 ### Frontend
+Vite / SolidJS
 
 ## Site du projet
 
