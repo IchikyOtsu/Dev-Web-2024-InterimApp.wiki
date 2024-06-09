@@ -12,7 +12,7 @@ Nous n'avons pas atteint l'intégralité des fonctionnalités prévues pour notr
 L'un des principaux points forts du projet réside dans sa capacité à intégrer de nouvelles technologies et outils de développement, ce qui a enrichi notre compréhension et notre compétence dans le maniement de ces technologies modernes. L'application bénéficie d'une bonne base en termes de conception et d'architecture, ce qui facilitera les extensions et améliorations futures.
 
 ## Delcroix Brice
-
+J'ai pris en charge la gestion de la base de données, la base du développement de l'API ainsi que sa documentation. De plus, j'ai implémenté la fonctionnalité qui permet d'afficher dans le planning les offres d'emploi acceptées par les utilisateurs, conformément à mon User Story. J'ai travaillé sur le système de role, la navigation (routage). J'ai participé en tant que dévellopeur secondaire dans d'autres US.
 
 ## Etudiant 2
 
