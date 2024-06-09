@@ -172,7 +172,21 @@ Le testing n'est pas fonctionnel ; j'ai des erreurs avec notre module de CSS pou
 Il y a plus d'explication sur la situation actuelle du groupe sur rapport de test et bilan en haut de la page.
 
 
-## 4.2 Etudiant 2
+## 4.2 Detilleux Bruno (US2.1)
+Afin de faire les Tests Unitaires pour ma partie qui est Frontend, j'ai d'abord voulu utiliser la librairie `Jest` étant apparemment compatible avec la technologie SolidJS (cité sur le site officiel) mais lors de la configuration de celui-ci j'ai eu des problèmes avec `Babel.js` qui est le transpileur utilisé avec `Jest`. Notre code étant écrit en Typescript celui-ci doit être transpilé en Javascript ECMAScript 2015+ afin d'être compris par `Jest`. `Babel.js` m'a posé des problèmes car il n'arrivait pas à traduire certaines fonctionnalités venant de SolidJS (car pas compatible à 100% avec cette technologie). Je n'ai pas réussi à trouver de solution et j'ai du abandonné cette idée.
+
+Je me suis alors tourné vers `Vitest` (car nous utilisions déjà le framework `Vite` principalement pour les rapports d'erreurs de notre projet) qui est compatible avec SolidJS jusqu'à certaines limites. Afin de faire des tests également sur des parties de code ne faisant pas appel à des librairies spécifiques j'ai utilisé `testing-library` étant compatibe et intégré à SolidJS.
+Pour ce faire j'ai d'abord installé les librairies et ensuite précisé dans les fichiers de configs quelles librairies utiliser (représenté en vert ci-dessous) :  
+
+<img width="337" alt="image" src="https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/115705028/2ee70f46-8f4b-4574-89e2-2b2f158de75a">
+
+Ensuite j'ai décidé de créer un fichier de test appelé `Advert.test.tsx` pour mon composant. J'ai rédigé quelques lignes de tests mais un problème est survenus : Nous utilisons un composant du framework SolidJS nous permettant de créer une dépendances entre 2 composants par le biais d'un autre composant spécifiquement créer pour imposer un état. Le problème étant que les librairies de tests ne savent pas être utilisées pour faire des tests sur des objets ayant des dépendances d'état. Je n'ai pas trouvé de solution pour mocker la valeur de l'état.
+
+Sur l'image ci-dessous on peut remarquer que la librairie de test bloque sur `useGlobalContext` qui est notre composant intermédiaire pour définir le type d'utilisateur et ainsi appliquer des conditions diverses sur des fonctionnalités du code : 
+
+<img width="960" alt="image" src="https://github.com/IchikyOtsu/Dev-Web-2024-InterimApp/assets/115705028/f585ca4d-7a13-4b3e-a341-73de67d87420">
+
+Par faute de temps nous n'avons pas pu continuer à chercher des solutions pour remédier à nos problèmes liés à nos test unitaires.
 
 ## 4.3 Etudiant 3
 
