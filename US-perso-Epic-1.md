@@ -24,7 +24,7 @@ Cette US se concentre uniquement sur la création de profils des candidats, un a
 - **US1.5 (Gestion de Compte):** Suit logiquement la création car un CV et les informations personneles peuvent changer au cours du temps.
 
 ## Critères d'Acceptation Clairs et Complets
-1. Le candidat sait modifier ses information personnelles et elle s'enregidtres.
+1. Le candidat sait modifier ses information personnelles et elle s'enregistres.
 2. Le candidats sait insérer plusieurs documents dans le formulaire.
 3. En cas d'erreur ou d'un champs vide, le formulaire ne se complète pas et l'indique au candidat.
 
