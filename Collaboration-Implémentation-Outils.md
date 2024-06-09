@@ -44,11 +44,27 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Lors de notre projet, nous avons mis en place plusieurs méthodes d'organisation pour assurer son bon déroulement. Voici quelques-unes des stratégies que nous avons utilisées:
+
+*    Réunions hebdomadaires : Nous avons convenu de nous réunir chaque semaine le mardi avant le coaching avec Mr Nël. Ces réunions étaient l'occasion de discuter des progrès réalisés jusqu'à présent, des défis rencontrés et des prochaines étapes à suivre. Elles permettaient également de prendre des décisions importantes ensemble.
+
+*    Répartition des tâches : Dès le début du projet, nous avons identifié les différentes tâches à accomplir et les avons réparties entre les membres du groupe en fonction de nos forces et de nos disponibilités. Cela nous a permis d'optimiser notre temps et nos ressources, tout en veillant à ce que chaque membre se sente impliqué et responsable.
+
+*    Communication régulière : En dehors des réunions hebdomadaires, nous avons maintenu une communication régulière via des outils tels que disord, des discussions entre les cours ou les plateformes de gestion de projet. Cela nous a permis de rester informés des avancées de chacun, de poser des questions et de résoudre rapidement les problèmes qui pouvaient survenir.
+
+*    Suivi des progrès : Pour garantir une gestion efficace du projet, nous avons mis en place un système de suivi des progrès qui nous permettait de surveiller de près l'avancement de chaque étape. Nous avons utilisé des outils tels que des des tableaux Kanban pour visualiser les tâches à accomplir, leur état d'avancement et les délais associés.
+
+*    Flexibilité et adaptation : Nous avons également été conscients de l'importance d'être flexibles et prêts à nous adapter aux changements imprévus. Cela signifiait être ouverts à de nouvelles idées, à des ajustements de plan et à des révisions de stratégie lorsque cela était nécessaire pour atteindre nos objectifs.
+
+En conclusion, bien que notre projet ait démarré un peu lentement et que nous n'ayons pas pu implémenter toutes les idées dès le départ, nous avons su faire preuve d'adaptabilité pour surmonter ces premiers obstacles. Grâce à notre engagement collectif, à nos réunions régulières, et à notre suivi attentif des progrès, nous avons réussi à rattraper le temps perdu et à rattraper une bonne partie du temps perdu. Cette expérience nous a permis de renforcer notre collaboration, notre efficacité organisationnelle, et notre capacité à nous adapter aux défis rencontrés en cours de route. Nous sommes fiers du travail accompli et des résultats obtenus, et nous sommes convaincus que les leçons apprises nous seront précieuses pour nos projets futurs.
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+Au sein de notre groupe, une atmosphère variée s'est progressivement développée, reflétant la diversité des personnalités. Certains membres se sont démarqués par leur dévouement et leur engagement sans faille dans le projet. Leur enthousiasme a agi comme un catalyseur, stimulant la collaboration et l'échange au sein de l'équipe.
+
+Cependant, d'autres membres ont fait face à des difficultés initiales. Malgré leurs efforts soutenus, ils ont mis plus de temps à trouver leur rythme et à finaliser leurs tâches. Leur parcours a été marqué par des défis et des apprentissages, mais ils ont finalement réussi à surmonter ces obstacles, démontrant une résilience et une détermination admirables.
+
+Malgré ces différentes dynamiques, l'ambiance générale du groupe est demeurée positive et constructive. Nous avons su faire preuve de patience, de compréhension et d'empathie envers les difficultés rencontrées par chacun, tout en reconnaissant et en valorisant les contributions de chacun. Cette expérience nous a permis de renforcer nos liens et notre capacité à travailler ensemble, malgré les défis rencontrés en cours de route.
 
 # 3. Outils utilisés
 
