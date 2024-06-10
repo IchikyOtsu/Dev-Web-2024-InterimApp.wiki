@@ -23,7 +23,11 @@ J'ai pris en charge l'ensemble du processus dè la création du composant 'adver
 ## Detilleux Bruno
 J'ai contribué à la création des composants Adverts (les petites cartes d'annonces s'affichant sur la page d'accueil des entreprises). J'ai également mis en place une première ébauche de la forme de la page contenant les Adverts qui s'afficheraient. J'ai fais la mise en place de la communication entre les composants Advert et le Backend afin que les données puissent être modifiées dans la base de données (tous ça avec l'aide de Brice afin de ne pas casser les routes déjà existante). J'ai également aidé Aloïs pour l'élaboration des premiers prototype de la barre de navigation du site. PL s'est chargé de m'aider à passer tout mon code existant fonctionnant avec du css de base à un code fonctionnant avec les composant css de la librairie Jundao Design. 
 
-## Etudiant 4
+## Lefèvre Pierre-Louis
+J'ai pris en charge la mise en place de la logique de connexion, y compris la gestion des tokens JWT pour sécuriser les sessions utilisateurs. J'ai également contribué à la structuration de la base de données, définissant les schémas et optimisant les relations entre les tables.
+Pour améliorer l'apparence du site, j'ai utilisé une librairie de styles, ce qui m'a obligé à convertir beaucoup de code existant et à créer de nouveaux composants, car cette tâche a été intégrée en milieu de projet. J'ai conçu et implémenté la page de notifications, en développant toute la logique API associée.
+Ma connaissance approfondie de SolidJS m'a permis d'accompagner les autres étudiants tout au long du projet, les aidant à surmonter des défis techniques et à écrire du code efficace. J'ai réalisé 90% de la User Story concernant la page des utilisateurs sur l'interface admin et j'ai recodé une grande partie de la User Story sur la gestion des annonces pour améliorer les performances et l'intégration avec le reste du projet.
+Enfin, j'ai pris en charge le déploiement de l'application en utilisant Docker et Caddy, assurant une configuration optimale et une gestion efficace des conteneurs et du serveur web.
 
 # 3. Bilan de la Collaboration
 
