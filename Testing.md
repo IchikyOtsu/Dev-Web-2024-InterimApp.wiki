@@ -213,7 +213,7 @@ En résumé, malgré de nombreuses tentatives et ajustements, nous avons été c
 
 Premièrement, le principal problème a été le timing de l'implémentation des tests unitaires. Je m'y suis pris tard, ce qui a conduit à un manque de temps pour les réaliser de manière fonctionnelle et efficace. Cette planification inadéquate a eu un impact significatif sur la qualité des tests.
 
-Initialement, j'ai utilisé Jest, un framework de test bien connu. Cependant, malgré plusieurs tentatives, je n'ai pas réussi à obtenir des résultats satisfaisants avec Jest. Face à ces difficultés, j'ai décidé de passer à Vitest, qui semblait mieux convenir à mon projet. Bien que Vitest se soit avéré plus concluant, une erreur persistante empêche toujours le bon fonctionnement de mes tests.
+Initialement, j'ai utilisé Jest, un framework de test bien connu. Cependant, malgré plusieurs tentatives, je n'ai pas réussi à obtenir des résultats satisfaisants avec Jest. Face à ces difficultés, j'ai décidé de passer à Vitest, qui semblait mieux convenir au projet. Bien que Vitest se soit avéré plus concluant, une erreur persistante empêche toujours le bon fonctionnement de mes tests.
 
 En rétrospective, il apparaît clairement que l'intégration des tests unitaires dès le début du développement aurait permis de détecter et de corriger les problèmes de manière plus efficace. Cette approche préventive aurait facilité la gestion des erreurs et assuré une meilleure qualité du code tout au long du processus de développement.
 
