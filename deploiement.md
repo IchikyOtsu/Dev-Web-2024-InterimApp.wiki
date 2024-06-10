@@ -23,7 +23,6 @@ Le déploiement de notre application se fait en plusieurs étapes, utilisant des
 3. **Outils Utilisés :**
    - **Docker:** Pour la conteneurisation des services (backend, base de données).
    - **Caddy:** Pour servir le frontend avec des fonctionnalités intégrées comme le HTTPS automatique.
-   - **GitHub Actions:** Pour CI/CD.
    - **PulseHeberg:** Comme fournisseur du VPS.
 
 ### 3. Automatisation (CI/CD)
