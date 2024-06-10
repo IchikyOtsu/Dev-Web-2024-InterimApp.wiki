@@ -16,11 +16,7 @@ Le déploiement de notre application se fait en plusieurs étapes, utilisant des
 1. **Préparation du Code :**
    - Le code source est hébergé sur un dépôt GitHub. Chaque nouvelle fonctionnalité ou correction de bug est développée sur des branches distinctes, puis fusionnée dans la branche principale après validation via des pull requests.
 
-2. **Mise à jour :**
-   - Les mises à jour du code se font de manière continue, dès qu'une nouvelle image Docker est disponible et validée.
-   - Des webhooks GitHub déclenchent automatiquement le script Ansible pour déployer les nouvelles images sur le VPS.
-
-3. **Outils Utilisés :**
+2. **Outils Utilisés :**
    - **Docker:** Pour la conteneurisation des services (backend, base de données).
    - **Caddy:** Pour servir le frontend avec des fonctionnalités intégrées comme le HTTPS automatique.
    - **PulseHeberg:** Comme fournisseur du VPS.
